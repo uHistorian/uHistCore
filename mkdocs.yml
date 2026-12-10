@@ -58,7 +58,6 @@ plugins:
             "OPC-UA": OPC-UA
             "OPC-UA - Client": OPC-UA - Client
             "OPC-UA - Serveur": OPC-UA - Server
-            "LIDAR-RS485": LIDAR-RS485
             "Visualisation": Visualization
             "Dataview sur Web": Dataview on Web
             "Dataview sur iPhone": Dataview on iPhone
