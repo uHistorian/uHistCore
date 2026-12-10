@@ -4,10 +4,10 @@ uHistorian has several data acquisition interfaces for data coming from differen
 
 The interfaces currently available are:
 
-- Yoctopuce components: up to 21 Yoctopuce components for signal measurement ([Yoctopuce, USB sensors and actuators](http://www.yoctopuce.com))
+- MQTT Interface
 
 - OPC-UA Client and Server interfaces
 
-- LIDAR - RS485
+- PC Info:  operational parameters about the computer running uHistorian (ex.: free memory, CPU usage, etc.)
 
 - OpenWeather: localized weather data site (with long/lat coordinates)
