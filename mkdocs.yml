@@ -47,7 +47,7 @@ plugins:
             "Accueil": Home
             "Manuel d'utilisation": User Manual
             "Configuration": Configuration
-            "Modules": Modules
+            "Devices": Devices
             "Tags": Tags
             "Groupes de Tags": Tag Groups
             "Notifications et gestion des événements": Notifications and event management
@@ -82,7 +82,7 @@ nav:
       - manuel-d-utilisation/index.md
       - "Configuration":
           - manuel-d-utilisation/configuration/index.md
-          - "Modules": manuel-d-utilisation/configuration/modules.md
+          - "Devices": manuel-d-utilisation/configuration/devices.md
           - "Tags": manuel-d-utilisation/configuration/tags.md
           - "Groupes de Tags": manuel-d-utilisation/configuration/groupes-de-tags.md
           - "Notifications et gestion des événements": manuel-d-utilisation/configuration/notifications-et-gestion-des-evenements.md
