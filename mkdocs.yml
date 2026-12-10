@@ -95,7 +95,6 @@ nav:
               - manuel-d-utilisation/interfaces/opc-ua/index.md
               - "OPC-UA - Client": manuel-d-utilisation/interfaces/opc-ua/opc-ua-client.md
               - "OPC-UA - Serveur": manuel-d-utilisation/interfaces/opc-ua/opc-ua-serveur.md
-          - "LIDAR-RS485": manuel-d-utilisation/interfaces/lidar-rs485.md
       - "Visualisation":
           - manuel-d-utilisation/visualisation/index.md
           - "Dataview sur Web": manuel-d-utilisation/visualisation/dataview-sur-web.md
