@@ -4,10 +4,10 @@ uHistorian possède plusieurs interfaces d’acquisition de données en provenan
 
 Les interfaces actuellement disponibles sont:
 
-- Composants Yoctopuce: Jusqu'à 21 composants Yoctopuce pour la mesure de signaux ([Yoctopuce, USB sondes et actuateurs](http://www.yoctopuce.com) )
+- Interfaces MQTT
 
 - Interfaces OPC-UA Client et Serveur
 
-- LIDAR - RS485
-
 - OpenWeather: Site de données météorologiques localisées (avec coordonnées long/lat)
+
+- PC Info: Extrait différents paramètres de l'ordinateur où roule uHistorian
