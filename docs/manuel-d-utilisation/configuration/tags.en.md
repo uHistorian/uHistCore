@@ -4,7 +4,7 @@ The Tag is the entity that holds all the data collected by uHistorian and forms 
 
 There are 4 types of Tag:
 
-- **Module**: measured by a sensor through a uHistorian module
+- **Device**: measured by a sensor through a uHistorian Device
 
 - **Calculation**: computed from other tags and linked by a formula or a program (Python language)
 
@@ -60,7 +60,7 @@ The functions for configuring a tag are as follows:
 
 7.  Enter the number of digits after the decimal point;
 
-8.  Specify the source of the tag: measured (module), calculated, external or totalizer (see the Totalizer section below);
+8.  Specify the source of the tag: measured (device), calculated, external or totalizer (see the Totalizer section below);
 
 9.  Specify whether a change of value, on a chart, is shown as a "ramp" or as a "staircase" (*step change*);
 
@@ -78,11 +78,11 @@ The functions for configuring a tag are as follows:
 
 ### Tab: Signal
 
-Lets you configure the signal parameters when the tag is of the type measured from a data collection module. For some sensors, a voltage signal (e.g. 0-5 V) or a current signal (e.g. 4-20 mA) is read and must be converted into a "physical" value. An equation is then used to convert the signal into a value, where the signal value is held in the variable SignalVal, which is used in the calculation.
+Lets you configure the signal parameters when the tag is of the type measured from a data collection device. For some sensors, a voltage signal (e.g. 0-5 V) or a current signal (e.g. 4-20 mA) is read and must be converted into a "physical" value. An equation is then used to convert the signal into a value, where the signal value is held in the variable SignalVal, which is used in the calculation.
 
 ![Screenshot](../../assets-en/tags/image-20220415-025404.png){ width=374 }
 
-1.  Choose the measurement sensor from the drop-down list. The sensors in this list were configured in the Module section of the application ([Modules](modules.md));
+1.  Choose the measurement sensor from the drop-down list. The sensors in this list were configured in the Device section of the application ([Devices](devices.md));
 
 2.  Enter the signal parameters:
 

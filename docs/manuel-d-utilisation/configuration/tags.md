@@ -4,7 +4,7 @@ Le Tag est l’entité qui contient toutes les données recueillies par uHistori
 
 Il y a 4 types de Tag:
 
-- **Module** mesuré par une sonde via un module uHistorian
+- **Device** mesuré par une sonde via un device uHistorian
 
 - **Calcul** à partir d’autres tags et relié par une formule ou un programme (language Python)
 
@@ -60,7 +60,7 @@ Les fonctions pour la configuration d'un tag sont les suivantes:
 
 7.  Entrer le nombre de chiffres après le point;
 
-8.  Spécifier la source du tag à savoir mesuré (module), calculé, externe ou totalisateur (voir la section Totalisateur ci-dessous);
+8.  Spécifier la source du tag à savoir mesuré (device), calculé, externe ou totalisateur (voir la section Totalisateur ci-dessous);
 
 9.  Spécfier si le changement de valeur, sur un graphique, sera montré par une une “rampe” pour par un “escalier” (*step change*);
 
@@ -78,11 +78,11 @@ Les fonctions pour la configuration d'un tag sont les suivantes:
 
 ### Onglet: Signal
 
-Permets de configurer les paramètres du signal lorsque ce dernier est de type mesuré à partir d'un module de collecte de données.  Pour certaines sondes, on lit un signal en voltage (ex.: 0-5 V) ou en ampérage (ex.: 4-20 mA) et il faut transformer le signal en valeur “physique”.  Il y a alors une équation pour transformer le signal en valeur où la valeur du  signal est sous la variable SignalVal qui est utilisée dans le calcul.
+Permets de configurer les paramètres du signal lorsque ce dernier est de type mesuré à partir d'un device de collecte de données.  Pour certaines sondes, on lit un signal en voltage (ex.: 0-5 V) ou en ampérage (ex.: 4-20 mA) et il faut transformer le signal en valeur “physique”.  Il y a alors une équation pour transformer le signal en valeur où la valeur du  signal est sous la variable SignalVal qui est utilisée dans le calcul.
 
 ![Capture d’écran](../../assets/tags/image-20220415-025404.png){ width=374 }
 
-1.  Choisir la sonde de mesure dans la liste défilente.  Les sondes sous cette liste ont été configurées dans la section Module de l'application ([Modules](modules.md) );
+1.  Choisir la sonde de mesure dans la liste défilente.  Les sondes sous cette liste ont été configurées dans la section Device de l'application ([Devices](devices.md) );
 
 2.  Entrer les paramètres du signal:
 
