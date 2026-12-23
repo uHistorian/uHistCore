@@ -28,6 +28,10 @@ The device configuration features are:
 
     Some devices are configured automatically when they first connect, with their sensors and tags. This is the case for MQTT devices and for devices with an automatic identification feature (e.g. YoctoHub boards). An automatically configured device is active but **not approved**: it still has to be checked, given a meaningful description and approved.
 
+    For MQTT, this automatic configuration requires an interface in `autodevice` mode ("Interfaces" page). `DeviceSections`, on each topic of its configuration, sets how many topic sections form the device name (1 by default). For example, with `DeviceSections` set to 3, the topic `uhist/devices/esp32/temp` gives the device `uhist.devices.esp32`.
+
+    The tag is created without a device if the topic does not have enough sections, if the sensor name is longer than 50 characters, or if the maximum number of devices is reached.
+
 - The device must be given a description and a unique identifier.
 
 - The parameters of each sensor must be confirmed and each sensor must be given a name (the name should be descriptive to make it easy to find).
@@ -147,7 +151,7 @@ Below the form are also the date of the device's last connection and the date of
 
 | Field           | Description                                                                                         |
 |-----------------|-----------------------------------------------------------------------------------------------------|
-| Sensor name     | Sensor name, used for the connection to the tag (the tag's "Sensor name" field). It must be unique. |
+| Sensor name     | Name of the sensor. It must be unique. It can be changed: the tag stays linked to its sensor.       |
 | Description     | Full description of the sensor                                                                      |
 | Sensor type     | Type of sensor, chosen from the list of sensor types configured in uHistorian                       |
 | Unit of measure | Unit of the measured value                                                                          |
@@ -155,7 +159,7 @@ Below the form are also the date of the device's last connection and the date of
 
 !!! info
 
-    For a sensor configured automatically over MQTT, the sensor name is the topic, with dots instead of slashes (e.g. `station.sht40.temperature`). Do not change this name, or the tag will no longer be linked to the sensor.
+    For a sensor configured automatically over MQTT, the sensor name is the topic, with dots instead of slashes (e.g. `station.sht40.temperature`), and its device is named, by default, after the first section of the topic (e.g. `station`). You can rename the sensor: the tag stays linked to it and its history is kept.
 
 ## Remove an existing device
 
