@@ -28,6 +28,10 @@ Les caractéristiques de la configuration des dispositifs sont :
 
     Certains dispositifs sont configurés automatiquement lors de leur première connexion, avec leurs sondes et leurs tags. C'est le cas des dispositifs MQTT et des dispositifs dotés d'une identification automatique (ex. : cartes YoctoHub). Un dispositif configuré automatiquement est actif, mais **non approuvé** : il reste à le vérifier, à lui donner une description significative et à l'approuver.
 
+    Pour MQTT, cette configuration automatique demande une interface en mode `autodevice` (page « Interfaces »). `DeviceSections`, sur chaque topic de sa configuration, donne le nombre de sections du topic qui forment le nom du dispositif (1 par défaut). Par exemple, avec `DeviceSections` à 3, le topic `uhist/devices/esp32/temp` donne le dispositif `uhist.devices.esp32`.
+
+    Le tag est créé sans dispositif si le topic n'a pas assez de sections, si le nom de la sonde dépasse 50 caractères ou si le nombre maximal de dispositifs est atteint.
+
 - Il faut donner une description et un identifiant unique au dispositif.
 
 - Il faut confirmer les paramètres de chaque sonde et leur donner un nom (le nom doit être descriptif pour faciliter sa recherche).
@@ -147,7 +151,7 @@ Sous le formulaire, on trouve aussi la date de la dernière connexion du disposi
 
 | Champ           | Description                                                                                   |
 |-----------------|-----------------------------------------------------------------------------------------------|
-| Nom sonde       | Nom de la sonde, utilisé pour la connexion au tag (champ « Nom Sonde » du tag). Il doit être unique. |
+| Nom sonde       | Nom de la sonde. Il doit être unique. On peut le modifier : le tag reste relié à sa sonde.    |
 | Description     | Description complète de la sonde                                                              |
 | Type sonde      | Type de sonde, choisi dans la liste des types de sondes configurés dans uHistorian           |
 | Unité de mesure | Unité de la valeur mesurée                                                                    |
@@ -155,7 +159,7 @@ Sous le formulaire, on trouve aussi la date de la dernière connexion du disposi
 
 !!! info
 
-    Pour une sonde configurée automatiquement par MQTT, le nom de la sonde est le topic, avec des points au lieu des barres obliques (ex. : `station.sht40.temperature`). Ne pas modifier ce nom, sinon le tag ne sera plus relié à la sonde.
+    Pour une sonde configurée automatiquement par MQTT, le nom de la sonde est le topic, avec des points au lieu des barres obliques (ex. : `station.sht40.temperature`), et son dispositif porte, par défaut, le nom de la première section du topic (ex. : `station`). Vous pouvez renommer la sonde : le tag y reste relié et son historique est conservé.
 
 ## Retirer un dispositif existant
 
