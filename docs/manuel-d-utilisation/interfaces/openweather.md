@@ -65,11 +65,29 @@ Chaque information de `Metrics` contient :
 
 | Clé | Obligatoire | Description |
 |---|---|---|
-| `Code` | Oui | Un des codes du tableau suivant, une fois par emplacement |
+| `Code` | Oui | Un des codes de la section [Informations disponibles](#informations-disponibles), une fois par emplacement |
 | `Name` | Oui | Nom repris dans celui du tag : lettres sans accent et chiffres, unique dans l'emplacement |
-| `Description` | Non | Description du tag. Par défaut, celle du tableau suivant, suivie du code de l'emplacement |
+| `Description` | Non | Description du tag. Par défaut, celle de la section [Informations disponibles](#informations-disponibles), suivie du code de l'emplacement |
 
-`Location` et `Name` ne doivent pas dépasser 89 caractères ensemble.
+### Validation de la configuration
+
+La page vérifie les emplacements et les informations lorsqu'on clique sur **Enregistrer**. S'il y a une erreur, rien n'est enregistré et chaque problème est expliqué en rouge, avec l'emplacement et le numéro de l'information en cause. La numérotation commence à 0 : `Quebec, Metrics[0]` est la première information de `Quebec`.
+
+| Élément | Règle |
+|---|---|
+| `Interval` | Nombre entier, 60 ou plus |
+| `Location` | Lettres sans accent et chiffres seulement ; jamais deux fois, ni dans l'instance, ni dans une autre instance OpenWeather |
+| `Latitude`, `Longitude` | Nombres sans guillemets, de -90 à 90 et de -180 à 180 |
+| `Metrics` | Au moins une information par emplacement |
+| `Code` | Un des codes de la section [Informations disponibles](#informations-disponibles), écrit exactement de la même façon (`Temp`, et non `temp`) ; une seule fois par emplacement |
+| `Name` | Lettres sans accent et chiffres seulement ; une seule fois par emplacement |
+| `Location` et `Name` | 89 caractères au plus ensemble |
+| `Description` | Texte entre guillemets ; seuls les 100 premiers caractères sont gardés |
+| Clé d'API | Refusée dans la configuration : la saisir dans le panneau **Mot de passe** |
+
+Pour les doublons de `Location` et de `Name`, les majuscules ne comptent pas : `Quebec` et `QUEBEC` sont le même emplacement.
+
+La page ne vérifie pas que les coordonnées sont celles du bon endroit, ni que la clé d'API est acceptée par OpenWeather.
 
 ## Informations disponibles
 
