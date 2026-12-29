@@ -38,6 +38,4 @@ The OPC Client from Integration Objects is easy to configure and works well. You
 
 Note that all the tags of the uHistorian server are under the same "topic" (uHObject) and are available to the connected OPC clients.
 
-![Screenshot](../../../assets-en/opc-ua-serveur/image-20250506-161257.png){ width=1031 }
-
 When the connection to the OPC Server "endpoint" is configured, go to Objects \| uHObject and all the tags appear. Drag the tags you want to follow into the window on the right and you will see the values update along with their timestamps.
