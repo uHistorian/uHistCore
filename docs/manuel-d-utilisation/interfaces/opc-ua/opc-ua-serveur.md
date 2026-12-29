@@ -1,43 +1,64 @@
 # OPC-UA - Serveur
 
-L’interface OPC-UA serveur permet de transmettre des données vers des OPC-UA clients pour tous les tags défini et actif de la base de données uHistorian.
+L'interface OPC-UA Serveur publie la valeur de tous les tags actifs (**Scan** à `On`) de uHistorian, quelle que soit leur source. Un client OPC UA peut les lire ou s'y abonner, mais pas les modifier : ils sont en **lecture seule**.
 
-On doit installer l'interface OPC-UA Serveur sur le serveur uHistorian qui inclus 2 connexions client. On peut ajouter des connexions client additonnelles moyenne l’achat d’une extension de licence. Le serveur OPC-UA peut aliment jusqu'à 10 connexions OPC-UA client.
+L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md).
 
-L’installation du serveur OPC-UA demande une licence d’installation qui vous sera fournir, moyenne l’achat d’une licence, par uHistorian et vous pouvez en faire la demande à i[nfo@uhistorian.com.](mailto:info@uhistorian.com)
+## Configuration de l'instance
 
-## Guide étape par étape
+Choisir la source de données `OPCUA` et le mode `server`. Une seule instance suffit.
 
-## Installation
+[![Formulaire de l'instance OPC-UA Serveur](../../../assets/interfaces/opc-ua-serveur/opcua-serveur-formulaire.png){ width=1000 }](../../../assets/interfaces/opc-ua-serveur/opcua-serveur-formulaire.png)
 
-L’installation d’une interface se fait par l’installateur Linux à partir d’un lien web (package) qui est fourni par le support technique de uHistorian.
+Exemple :
 
-Suite à l’installation, un enregistrement est inséré dans la liste des interfaces OPC qui est installée sur le serveur uHistorian.
+```json
+{
+    "Endpoint": "opc.tcp://0.0.0.0:48410/uhistorian/",
+    "Username": "compte_opc",
+    "ScanRate": 1000
+}
+```
 
-Il faut configurer les paramètres de l’insterface (Menu principale \| Configuration \| Paramètres et sélectionner la section **Interfaces OPC-UA**).
+| Clé | Obligatoire | Description |
+|---|---|---|
+| `Endpoint` | Oui | Adresse d'écoute : `opc.tcp://0.0.0.0:<port>/<chemin>/`. Garder `0.0.0.0` : le serveur répond alors sur toutes ses adresses réseau |
+| `Username` | Non | Compte que les clients doivent fournir ; son mot de passe se saisit dans le panneau **Mot de passe**. Les connexions anonymes sont alors refusées. Sans `Username`, tous les clients se connectent de façon anonyme |
+| `ScanRate` | Non | Période de mise à jour des valeurs publiées, en millisecondes, de 100 à 3 600 000 (1000 par défaut) |
+| `SecurityMode` | Non | `None` seulement |
 
-![Capture d’écran](../../../assets/opc-ua-serveur/image-20250506-155606.png){ width=977 }
+Un tag ajouté, ou dont on change **Scan**, est publié ou retiré automatiquement, sans redémarrer le service.
 
-Il faut configurer les paramètres de connexion de cette instance du OPC Serveur. Pour ce faire, cliquer sur l’interface dont vous désirez modifier et les paramètres apparaitront au-dessous. Lorsque les changements sont terminés, cliquer sur le bouton de sauvegarde.
+## Connexion d'un client
 
-![Capture d’écran](../../../assets/opc-ua-serveur/image-20250506-155754.png){ width=1056 }
+| Paramètre du client | Valeur |
+|---|---|
+| Adresse | `opc.tcp://<adresse du serveur uHistorian>:48410/uhistorian/` (le port et le chemin de l'`Endpoint`) |
+| Sécurité | `None` |
+| Authentification | Le compte et le mot de passe de l'instance, ou anonyme si elle n'a pas de compte |
 
-Les paramètres qui peuvent être modifiés sont:
+Tous les tags sont dans le dossier **Objects | uHObject** et portent leur nom uHistorian. Un tag qui n'a encore reçu aucune valeur est publié avec le statut `BadWaitingForInitialData`.
 
-1.  Adresse du “end point” du serveur OPC dans le format **opc.tcp://**\<adresse IP du serveur\>**/**
+!!! warning
 
-2.  Indicateur pour connecter avec un compte et un mot de passe. Si la case est cochée, il faut fournir le compte et mot-de-passe configuré sur le serveur OPC et qui devront être fourni par le client OPC. <br>Si la case n’est pas cochée, la connexion est “anonyme”.
+    Le port du serveur doit être ouvert dans le pare-feu du serveur uHistorian : communiquer avec le support technique. Les échanges ne sont pas chiffrés : ne pas rendre ce port accessible depuis Internet.
 
-Les autres mécanismes de protection tel que l’encryption HTTPS et l’utilisation de certificats ne sont pas supportés par la version actuelle du OPC Serveur de uHistorian.
+## Essais avec un client OPC UA sur Windows
 
-## Essais avec un client OPC sur Windows.
+Nous recommandons **Prosys OPC UA Browser**, disponible sur <https://www.prosysopc.com/>. D'autres clients fonctionnent aussi, comme celui d'[Integration Objects](https://www.integrationobjects.com).
 
-On peut tester le bon fonctionnement du client OPC à l’aide d’un client OPC sur Windows. Cet outil permet de tester la bonne configuration du OPC Serveur.
+1.  Créer une connexion vers l'adresse du tableau précédent, avec la sécurité `None` ;
 
-Le OPC Client de la firme Integration Objects est facile a configurer et fonctionne bien. Vous pouvez le télécharger au [www.integrationobjects.com.](http://www.integrationobjects.com)
+2.  Fournir le compte et le mot de passe de l'instance, s'il y en a un ;
 
-Un fait à noter est que tous les tags du serveur uHistorian sont sous le même “topic” (uHObject) et sont disponibles aux clients OPC connectés.
+3.  Ouvrir **Objects | uHObject** : tous les tags actifs apparaissent ;
 
-![Capture d’écran](../../../assets/opc-ua-serveur/image-20250506-161257.png){ width=1031 }
+4.  Sélectionner les tags à suivre : leurs valeurs et leur heure se mettent à jour.
 
-Lorsque la connection vers le “endpoint” du OPC Serveur est configuré, allez sous Objects \| uHObject et tous les tags apparaissent. Acheminez les tags que vous voulez suivre dans la fenêtre de droite et vous verrez les valeurs se mettre à jour ainsi que leur timestamp.
+## Problèmes fréquents
+
+| Situation | Cause probable |
+|---|---|
+| Le client ne se connecte pas | Service arrêté, port fermé dans le pare-feu, ou adresse inexacte (ne pas utiliser `0.0.0.0` dans le client) |
+| Le client est refusé | Compte ou mot de passe inexact, connexion anonyme alors que l'instance a un compte, ou sécurité autre que `None` |
+| Un tag n'apparaît pas | Son **Scan** est à `Off` |

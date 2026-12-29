@@ -1,61 +1,94 @@
 # OPC-UA - Client
 
-L’interface OPC-UA client permet de recevoir des données d’un OPC-UA Server et de stocker ces données dans un tag de la base de données uHistorian.
+L'interface OPC-UA Client lit les données d'un serveur OPC UA et les enregistre dans des tags de uHistorian.
 
-On doit installer une interface OPC-UA Client par source OPC-UA Server et ce qui veut dire qu’il y aura autant d’OPC-UA Client que d’OPC-UA Serveur à connecter.
+Une instance se connecte à **un seul** serveur OPC UA : il faut donc une instance par serveur à lire. L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md).
 
-L’installation d’un OPC-UA Client demande une licence d’installation qui vous sera fournir par uHistorian et vous pouvez en faire la demande à i[nfo@uhistorian.com.](mailto:info@uhistorian.com)
+## Configuration de l'instance
 
-## Guide étape par étape
+Choisir la source de données `OPCUA`, puis le mode :
 
-## Installation
+- `polling` : l'interface lit tous ses tags à chaque période (`ScanRate`) ;
+- `subscription` : l'interface s'abonne aux tags et le serveur OPC UA envoie les changements. Une valeur qui ne change pas est quand même réécrite à chaque période : l'archivage et les totalisateurs fonctionnent comme en mode `polling`.
 
-L’installation d’une interface se fait par l’installateur Linux à partir d’un lien web (package) qui est fourni par le support technique de uHistorian.
+[![Formulaire d'une instance OPC-UA Client](../../../assets/interfaces/opc-ua-client/opcua-client-formulaire.png){ width=1000 }](../../../assets/interfaces/opc-ua-client/opcua-client-formulaire.png)
 
-Une instance de l’interface permet de connecter un seul serveur OPC.
+Exemple :
 
-Suite à l’installation, un enregistrement est inséré dans la liste des interfaces OPC qui est installée sur le serveur uHistorian.
+```json
+{
+    "ServerUrl": "opc.tcp://serveur-opc:4840/",
+    "Username": "compte_opc",
+    "ScanRate": 1000
+}
+```
 
-Il faut configurer les paramètres de l’insterface (Menu principale \| Configuration \| Paramètres et sélectionner la section **Interfaces OPC-UA**.
+| Clé | Obligatoire | Description |
+|---|---|---|
+| `ServerUrl` | Oui | Adresse du serveur OPC UA : `opc.tcp://<nom ou adresse IP>:<port>[/chemin]` |
+| `Username` | Non | Compte sur le serveur OPC UA ; son mot de passe se saisit dans le panneau **Mot de passe**. Sans `Username`, la connexion est anonyme : le serveur doit l'accepter |
+| `ScanRate` | Non | Période en millisecondes, de 100 à 3 600 000 (1000 par défaut) |
+| `SecurityMode` | Non | `None` seulement |
 
-![Capture d’écran](../../../assets/opc-ua-client/image-20220815-001101.png){ width=442 }
-
-Pour chaque interface Client, il faut configurer les paramètres de connexion de cette instance du OPC Client. Pour ce faire, cliquer sur l’interface dont vous désirez modifier et les paramètres apparaitront au-dessous. Lorsque les changements sont terminés, cliquer sur le bouton de sauvegarde.
-
-![Capture d’écran](../../../assets/opc-ua-client/image-20220815-001237.png){ width=374 }
-
-Les paramètres qui peuvent être modifiés sont:
-
-1.  Adresse du “end point” du serveur OPC dans le format **opc.tcp://**\<adresse IP du serveur\>**/**\<topic des tags\>
-
-2.  Indicateur pour connecter avec un compte et mot de passe. Si la case est cochée, il faut fournir le compte et mot-de-passe configuré sur le serveur OPC. <br>Si la case n’est pas cochée, la connexion est “anonyme”. Dans ce cas, assurez-vous que le serveur acceptera ce type de connexion.
+C'est uHistorian qui se connecte au serveur OPC UA : ce dernier doit être joignable depuis le serveur uHistorian.
 
 ## Configuration des tags
 
-Lorsque l’interface OPC-UA Client est installée et configurée correctement, il suffit de créer des tags qui se connecte à l’interface et de configurer l’adresse du tag correspondant sur le serveur OPC.
+Contrairement à MQTT et à OpenWeather, cette interface ne crée pas de tags. Une fois l'instance enregistrée, créer un tag pour chaque valeur à lire :
 
-1.  Aller vers l’onglet Tags et créer un nouveau tag;
+1.  Aller dans la page [Tags](../../configuration/tags.md) et créer un nouveau tag ;
 
-2.  Dans l’onglet Général, entrer les paramètres du tag, entre autres, choisir comme Type de tag, l’interface OPC configuré à la section précédente;
+2.  Dans l'onglet **Général**, entrer les paramètres du tag et choisir `OPCUA` dans **Data Source** ;
 
-3.  Dans le champ Instrument Tag, saisir les coordonnées du tag correspondant sur le serveur OPC;
+3.  Choisir l'instance dans la liste **Interface** ;
 
-4.  Entrer tous les autres paramètres du tag dans les onglets Signal et Archive;
+4.  Entrer l'**Adresse OPC UA** de la valeur sur le serveur (voir ci-dessous) ;
 
-5.  Cliquer sur le bouton de sauvegarde.
+5.  Mettre **Scan** à `On` : seuls ces tags sont lus ;
 
-![Capture d’écran](../../../assets/opc-ua-client/image-20220815-034304.png){ width=442 }
+6.  Entrer les autres paramètres dans les onglets **Signal** et **Archive** ;
 
-Aller dans Dataview pour tester que les données du nouveau tag parviennent correctement.
+7.  Cliquer sur le bouton de sauvegarde.
 
-## Essais et simulateur OPC-UA Server
+[![Onglet Général d'un tag OPC UA](../../../assets/interfaces/opc-ua-client/opcua-client-tag.png){ width=1000 }](../../../assets/interfaces/opc-ua-client/opcua-client-tag.png)
 
-On peut tester le bon fonctionnement du client OPC à l’aide d’un simulateur de serveur OPC. Il existe plusieurs simulateur de serveur OPC.
+### Adresse OPC UA
 
-La recommandation est d’utiliser le simulateur de Prosys disponible au <https://www.prosysopc.com/>
+| Format | Exemple |
+|---|---|
+| NodeId | `ns=3;i=1004`, `ns=2;s=Temperature_01` |
+| NodeId avec le nom complet de l'espace de noms : reste valide si le serveur change ses numéros | `nsu=http://www.prosysopc.com/OPCUA/SimulationNodes/;i=1004` |
+| Chemin depuis `Objects` (ancien format) | `2:Realtimedata,2:Tag13` |
 
-![Capture d’écran](../../../assets/opc-ua-client/image-20220815-033254.png){ width=340 }
+Le NodeId se lit dans un client OPC UA, comme Prosys OPC UA Browser, dans les attributs de la valeur. L'adresse compte au plus 100 caractères.
 
-Pour tester l’interface, utiliser Dataview et visualiser les tags OPC afin de valider que les données arrivent correctement du serveur OPC.
+### À savoir
 
-Aussi, il est possible de s’assurer que l’interface OPC fonctionne correctement sur la passerelle uHistorian.
+- Un tag ajouté, modifié ou mis à **Scan** `Off` est pris en compte en moins d'une minute, sans redémarrer le service ;
+- Les valeurs sont enregistrées comme des nombres. Un booléen devient 0 ou 1 ; un texte est ignoré ;
+- Une valeur que le serveur déclare de mauvaise qualité n'est pas enregistrée ;
+- Une adresse introuvable est signalée une fois dans la page **Messages**. Les autres tags continuent d'être lus ;
+- Si l'instance est supprimée, ses tags ne sont plus lus : leur choisir une autre instance dans la liste **Interface**.
+
+## Problèmes fréquents
+
+| Situation | Cause probable |
+|---|---|
+| Le service s'arrête au démarrage | Configuration invalide, ou compte ou connexion anonyme refusés par le serveur OPC UA (voir la page **Messages**) |
+| Le service est en marche, mais aucune valeur n'arrive | Serveur OPC UA injoignable (l'interface réessaie toutes les 10 secondes), adresse inexacte ou **Scan** à `Off` |
+
+## Essais avec un simulateur
+
+On peut essayer l'interface avec un simulateur de serveur OPC UA. Nous recommandons **Prosys OPC UA Simulation Server**, disponible sur <https://www.prosysopc.com/>.
+
+![Fenêtre du simulateur Prosys](../../../assets/interfaces/opc-ua-client/prosys-simulateur.png){ width=600 }
+
+1.  Installer et démarrer le simulateur sur un poste du réseau ;
+
+2.  Copier l'adresse **Connection Address (UA TCP)** dans `ServerUrl`. Remplacer le nom du poste par son adresse IP si le serveur uHistorian ne le trouve pas ;
+
+3.  Ouvrir le port du simulateur (53530) dans le pare-feu du poste ;
+
+4.  Créer un tag avec l'adresse d'une valeur simulée, par exemple `ns=3;i=1001` (`Counter`) ou `ns=3;i=1004` (`Sinusoid`) ;
+
+5.  Démarrer l'instance, puis vérifier dans Dataview ou dans la page **Tags** que la valeur change comme dans le simulateur.
