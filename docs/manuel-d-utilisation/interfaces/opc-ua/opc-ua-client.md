@@ -89,6 +89,8 @@ On peut essayer l'interface avec un simulateur de serveur OPC UA. Nous recommand
 
 3.  Ouvrir le port du simulateur (53530) dans le pare-feu du poste ;
 
-4.  Créer un tag avec l'adresse d'une valeur simulée, par exemple `ns=3;i=1001` (`Counter`) ou `ns=3;i=1004` (`Sinusoid`) ;
+4.  Créer un tag avec l'adresse d'une valeur simulée, par exemple `ns=3;i=1001` (`Counter`) ou `ns=3;i=1004` (`Sinusoid`). Dans le simulateur, l'adresse se lit à la ligne **NodeId** de l'onglet **Objects**, après avoir sélectionné la valeur :
+
+    [![NodeId de la valeur Counter dans le simulateur Prosys](../../../assets/interfaces/opc-ua-client/prosys-nodeid.png){ width=1000 }](../../../assets/interfaces/opc-ua-client/prosys-nodeid.png)
 
 5.  Démarrer l'instance, puis vérifier dans Dataview ou dans la page **Tags** que la valeur change comme dans le simulateur.
