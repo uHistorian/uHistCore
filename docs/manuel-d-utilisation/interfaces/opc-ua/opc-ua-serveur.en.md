@@ -16,11 +16,7 @@ After installation, a record is inserted into the list of OPC interfaces install
 
 The interface parameters must be configured (Main menu \| Configuration \| Settings, then select the **OPC-UA Interfaces** section).
 
-![Screenshot](../../../assets-en/opc-ua-serveur/image-20250506-155606.png){ width=977 }
-
 The connection parameters of this OPC Server instance must be configured. To do so, click the interface you want to modify and the parameters appear below it. When the changes are finished, click the save button.
-
-![Screenshot](../../../assets-en/opc-ua-serveur/image-20250506-155754.png){ width=1056 }
 
 The parameters that can be modified are:
 
