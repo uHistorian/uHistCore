@@ -18,11 +18,7 @@ After installation, a record is inserted into the list of OPC interfaces install
 
 The interface parameters must be configured (Main menu \| Configuration \| Settings, then select the **OPC-UA Interfaces** section).
 
-![Screenshot](../../../assets-en/opc-ua-client/image-20220815-001101.png){ width=442 }
-
 For each Client interface, the connection parameters of this OPC Client instance must be configured. To do so, click the interface you want to modify and the parameters appear below it. When the changes are finished, click the save button.
-
-![Screenshot](../../../assets-en/opc-ua-client/image-20220815-001237.png){ width=374 }
 
 The parameters that can be modified are:
 
@@ -43,8 +39,6 @@ When the OPC-UA Client interface is installed and correctly configured, all that
 4.  Enter all the other tag parameters in the Signal and Archive tabs;
 
 5.  Click the save button.
-
-![Screenshot](../../../assets-en/opc-ua-client/image-20220815-034304.png){ width=442 }
 
 Go to Dataview to check that the data of the new tag arrives correctly.
 
