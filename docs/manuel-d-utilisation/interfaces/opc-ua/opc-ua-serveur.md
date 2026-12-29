@@ -51,7 +51,9 @@ Nous recommandons **Prosys OPC UA Browser**, disponible sur <https://www.prosyso
 
 2.  Fournir le compte et le mot de passe de l'instance, s'il y en a un ;
 
-3.  Ouvrir **Objects | uHObject** : tous les tags actifs apparaissent ;
+3.  Ouvrir **Objects | uHObject** : tous les tags actifs apparaissent :
+
+    [![Tags de uHistorian dans Prosys OPC UA Browser](../../../assets/interfaces/opc-ua-serveur/prosys-browser.png){ width=1000 }](../../../assets/interfaces/opc-ua-serveur/prosys-browser.png)
 
 4.  Sélectionner les tags à suivre : leurs valeurs et leur heure se mettent à jour.
 
