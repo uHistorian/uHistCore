@@ -62,8 +62,8 @@ Un topic est formé de sections séparées par `/`. Deux jokers permettent d'en 
 
 | Joker | Signification | Exemple | Reçoit |
 |---|---|---|---|
-| `+` | Une section, n'importe laquelle | `maison/+/temp` | `maison/salon/temp`, `maison/cuisine/temp` |
-| `#` | Tout ce qui suit (à la fin seulement) | `maison/#` | Tous les topics qui commencent par `maison/` |
+| `+` | Une section, n'importe laquelle | `chalet/+/temp` | `chalet/salon/temp`, `chalet/cuisine/temp` |
+| `#` | Tout ce qui suit (à la fin seulement) | `chalet/#` | Tous les topics qui commencent par `chalet/` |
 
 `#` seul reçoit tous les topics que le compte a le droit de lire.
 
@@ -74,7 +74,7 @@ Le tag est créé à la réception du premier message d'un topic. Son nom est le
 | Topic | Tag |
 |---|---|
 | `station/sht40/temperature` | `UH:station:sht40:temperature.pv` |
-| `maison/salon/temp` | `UH:maison:salon:temp.pv` |
+| `chalet/salon/temp` | `UH:chalet:salon:temp.pv` |
 
 Le topic est inscrit dans le champ **Instrument Tag** : c'est lui qui relie le tag à ses messages, ne pas le modifier. On peut compléter les autres champs dans la page [Tags](../../configuration/tags.md), par exemple la description et les unités.
 
@@ -104,19 +104,19 @@ Pour le choisir, compter les sections jusqu'à celle, comprise, qui identifie ce
 |---|---|---|---|
 | `station/sht40/temperature` | absent ou 1 | `station` | `station.sht40.temperature` |
 | `station/sht40/temperature` | 2 | `station.sht40` | `station.sht40.temperature` |
-| `maison/salon/temp` | 2 | `maison.salon` | `maison.salon.temp` |
+| `chalet/salon/temp` | 2 | `chalet.salon` | `chalet.salon.temp` |
 | `uhist/devices/esp32/temp` | 3 | `uhist.devices.esp32` | `uhist.devices.esp32.temp` |
-| `maison/temp` | 2 | aucun : il ne reste pas de section pour la mesure | aucune |
+| `chalet/temp` | 2 | aucun : il ne reste pas de section pour la mesure | aucune |
 
 **Exemple 1 : un dispositif par pièce**
 
 ```json
 "Devices": [
-    {"DeviceID": "maison", "DeviceName": "Maison", "Topic": "maison/#", "DeviceSections": 2}
+    {"DeviceID": "chalet", "DeviceName": "Chalet", "Topic": "chalet/#", "DeviceSections": 2}
 ]
 ```
 
-`maison/salon/temp` et `maison/salon/humidite` donnent le dispositif `maison.salon`, avec deux sondes. `maison/cuisine/temp` donne le dispositif `maison.cuisine`.
+`chalet/salon/temp` et `chalet/salon/humidite` donnent le dispositif `chalet.salon`, avec deux sondes. `chalet/cuisine/temp` donne le dispositif `chalet.cuisine`.
 
 **Exemple 2 : une règle générale et une exception**
 
