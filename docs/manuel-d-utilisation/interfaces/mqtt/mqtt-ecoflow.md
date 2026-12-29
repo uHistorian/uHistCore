@@ -1,6 +1,6 @@
 # MQTT - EcoFlow
 
-Le mode `ecoflow` de l'interface MQTT reçoit les données de stations d'énergie EcoFlow (ex. Delta 2, River 2) par le broker d'EcoFlow, sur Internet, et les enregistre dans des tags.
+Le mode `ecoflow` de l'interface MQTT reçoit les données de batteries EcoFlow (ex. Delta 2, River 2) par le broker d'EcoFlow, sur Internet, et les enregistre dans des tags.
 
 L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md) ; les notions de broker et de topic, dans la page [MQTT](index.md).
 
@@ -8,9 +8,30 @@ L'ajout d'une instance, le mot de passe et les boutons du service sont décrits 
 
 Il faut avoir :
 
-- le **compte MQTT** et son **mot de passe**, fournis par EcoFlow avec l'accès développeur (le compte commence par `open-`). Ce ne sont pas ceux de l'application mobile ;
-- le **numéro de série** de chaque appareil, visible dans l'application EcoFlow ;
-- le nom de la donnée à lire dans chaque appareil, par exemple `outputWatts`.
+- l'**accès développeur** d'EcoFlow, à demander (voir ci-dessous) ;
+- le **compte MQTT** et son **mot de passe**, obtenus avec cet accès (le compte commence par `open-`). Ce ne sont pas ceux de l'application mobile ;
+- le **numéro de série** de chaque batterie ;
+- le nom de la donnée à lire dans chaque batterie, par exemple `outputWatts`.
+
+### Obtenir l'accès développeur et les numéros de série
+
+1.  Ouvrir la plateforme de développeur d'EcoFlow, <https://developer.ecoflow.com/us>, cliquer sur **Become a Developer** et demander l'accès avec le compte EcoFlow auquel les batteries sont liées ;
+
+2.  Une fois l'accès accordé, créer les clés `accessKey` et `secretKey` sur la plateforme. Les garder secrètes : elles donnent accès aux batteries. Elles ne s'inscrivent pas dans uHistorian ;
+
+3.  Avec ces clés, faire les deux requêtes suivantes à l'API d'EcoFlow :
+
+    | Requête | Ce qu'elle donne |
+    |---|---|
+    | `/iot-open/sign/device/list` | Les batteries du compte. Le **numéro de série** est dans `sn` |
+    | `/iot-open/sign/certification` | Le **compte MQTT** (`certificateAccount`) et son **mot de passe** (`certificatePassword`) |
+
+La façon de faire ces requêtes est expliquée dans la [documentation d'EcoFlow](https://developer.ecoflow.com/us/document/introduction) (en anglais), à la page **General Information** : sections *HTTP access steps*, *Query the user's bound device list* et *MQTT certificate acquisition*.
+
+!!! note
+
+    - La liste ne contient que les batteries liées directement au compte, pas celles qu'un autre utilisateur a partagées ;
+    - Le numéro de série seul se trouve aussi dans l'application EcoFlow. L'accès développeur reste nécessaire pour le compte MQTT.
 
 ## Configuration
 

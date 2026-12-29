@@ -10,7 +10,7 @@ Une instance se connecte à **un seul** broker. L'ajout d'une instance, le mot d
 |---|---|
 | `generic` | Crée un tag pour chaque topic reçu |
 | `autodevice` | Comme `generic`, et crée aussi le dispositif et la sonde de chaque topic (voir [Mode autodevice](#mode-autodevice)) |
-| `ecoflow` | Pour les stations d'énergie EcoFlow (voir [MQTT - EcoFlow](mqtt-ecoflow.md)) |
+| `ecoflow` | Pour les batteries EcoFlow (voir [MQTT - EcoFlow](mqtt-ecoflow.md)) |
 
 En modes `generic` et `autodevice`, chaque message doit contenir **un seul nombre**, par exemple `21.5`. Un message qui contient du texte ou du JSON est ignoré.
 
