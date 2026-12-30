@@ -1,6 +1,6 @@
 # General settings
 
-The purpose of this screen is to configure the general settings of the uHistorian gateway, including the customer references (customer name, site details, etc.), the external communication links, the module monitoring (*watchdog*) and certain uHistorian usage parameters. This screen also hosts the configuration of interfaces such as OPC-UA, MQTT, LIDAR485 and others.
+The purpose of this screen is to configure the general settings of the uHistorian gateway, including the customer references (customer name, site details, etc.), the external communication links, the device monitoring (*watchdog*) and certain uHistorian usage parameters. This screen also hosts the configuration of interfaces such as OPC-UA, MQTT, LIDAR485 and others.
 
 ![Screenshot](../../assets-en/parametres-generaux/image-20220418-150658.png){ width=387 }
 
@@ -22,7 +22,7 @@ This section lets you define the site and its details.
 
 4.  The "Tag prefix" field is made up of a maximum of 5 characters, which are added at the start of every tag created in "automatic" mode;
 
-5.  The maximum number of modules and the maximum number of tags that the gateway can host are also displayed on screen;
+5.  The maximum number of devices and the maximum number of tags that the gateway can host are also displayed on screen;
 
 6.  **Always click the save button to record the changes you made on the screen**.
 
@@ -46,7 +46,7 @@ These fields contain the email sending settings.
 
 ## System operating error notifications (watchdog)
 
-This section lets you configure the error notification utility (SC-Watchdog). This function monitors system errors and sends an email to the recipients who are marked to receive error messages. In addition, the Watchdog function monitors communication with the "active" data collection modules, sends an email when communication is lost, and keeps sending a message for as long as the module has not come back.
+This section lets you configure the error notification utility (SC-Watchdog). This function monitors system errors and sends an email to the recipients who are marked to receive error messages. In addition, the Watchdog function monitors communication with the "active" data collection devices, sends an email when communication is lost, and keeps sending a message for as long as the device has not come back.
 
 ![Screenshot](../../assets-en/parametres-generaux/image-20220419-010246.png){ width=340 }
 
@@ -56,9 +56,9 @@ This section lets you configure the error notification utility (SC-Watchdog). Th
 
 3.  SMS Topic: text of the SMS text message;
 
-4.  Execution frequency: frequency, in minutes, for monitoring the Modules and Tags;
+4.  Execution frequency: frequency, in minutes, for monitoring the Devices and Tags;
 
-5.  Validate Modules: option for monitoring the Modules. You may want to stop monitoring the Modules if they are on the cellular network or if no measurement module is installed in the system.
+5.  Validate Devices: option for monitoring the Devices. You may want to stop monitoring the Devices if they are on the cellular network or if no measurement device is installed in the system.
 
 6.  Validate Tags: option for monitoring the Tags.
 

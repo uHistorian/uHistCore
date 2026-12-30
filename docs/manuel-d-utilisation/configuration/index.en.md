@@ -2,7 +2,7 @@
 
 The configuration functions let you manage the operating parameters of the various uHistorian components, including:
 
-- Creating and editing Modules
+- Creating and editing Devices
 
 - Creating and editing Tags
 

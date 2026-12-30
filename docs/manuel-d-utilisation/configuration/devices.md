@@ -1,6 +1,6 @@
 # Dispositifs
 
-Un dispositif est un appareil électronique qui permet la capture de signaux directement (ex. : 4-20 mA, tension, etc.) ou de se raccorder à des sondes de mesure (ex. : humidité, température, etc.). uHistorian accepte les dispositifs de toutes les marques, par exemple les modules Yoctopuce ou les capteurs qui publient leurs mesures par MQTT. Veuillez consulter la section sur les modules uHistorian pour plus d'information.
+Un dispositif est un appareil électronique qui permet la capture de signaux directement (ex. : 4-20 mA, tension, etc.) ou de se raccorder à des sondes de mesure (ex. : humidité, température, etc.). uHistorian accepte les dispositifs de toutes les marques, par exemple ceux de Yoctopuce ou les capteurs qui publient leurs mesures par MQTT. Veuillez consulter la section sur les dispositifs uHistorian pour plus d'information.
 
 Une fois qu'un dispositif est raccordé à votre réseau sans fil ou câblé, ou directement à la passerelle, il faut l'ajouter dans l'application de configuration afin que la passerelle puisse en acquérir les données.
 
@@ -56,7 +56,7 @@ Pour activer ou désactiver un dispositif :
 
 ## Insérer un nouveau dispositif
 
-1.  Ouvrir l'application de configuration et cliquer sur le bouton **Devices** pour avoir accès à la liste des dispositifs configurés au sein de la passerelle uHistorian ;
+1.  Ouvrir l'application de configuration et cliquer sur le bouton **Dispositifs** pour avoir accès à la liste des dispositifs configurés au sein de la passerelle uHistorian ;
 
 2.  Pour ajouter un nouveau dispositif, cliquer sur le bouton « + » situé au bas de l'arborescence des dispositifs :
 

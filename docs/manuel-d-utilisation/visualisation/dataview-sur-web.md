@@ -4,7 +4,7 @@ Dataview sur Web vous permet de visualiser vos données et d'en tirer toute la v
 
 - Permets de visualiser jusqu’à 8 Tags sur un même graphique
 
-- Accès aux données en temps réel en provenance d’un module
+- Accès aux données en temps réel en provenance d’un dispositif
 
 - Sauvegarde les paramètres d’un affichage et permets d’y accéder à une session suivante
 

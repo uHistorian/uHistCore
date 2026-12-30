@@ -1,6 +1,6 @@
 # Devices
 
-A device is an electronic unit that captures signals directly (e.g. 4-20 mA, voltage, etc.) or connects to measurement sensors (e.g. humidity, temperature, etc.). uHistorian accepts devices of any brand, for example Yoctopuce modules or sensors that publish their measurements over MQTT. Please refer to the section on uHistorian modules for more information.
+A device is an electronic unit that captures signals directly (e.g. 4-20 mA, voltage, etc.) or connects to measurement sensors (e.g. humidity, temperature, etc.). uHistorian accepts devices of any brand, for example those from Yoctopuce or sensors that publish their measurements over MQTT. Please refer to the section on uHistorian devices for more information.
 
 Once a device is connected to your wireless or wired network, or directly to the gateway, it must be added in the configuration application so that the gateway can acquire its data.
 

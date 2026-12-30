@@ -4,7 +4,7 @@ Dataview on Web lets you view your data and get the full value from it:
 
 - Lets you view up to 8 Tags on the same chart
 
-- Access to real-time data coming from a module
+- Access to real-time data coming from a device
 
 - Saves the parameters of a display and lets you access it in a later session
 

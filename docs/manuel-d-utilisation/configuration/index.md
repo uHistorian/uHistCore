@@ -2,7 +2,7 @@
 
 Les fonctions de configuration permettent de gérer les paramètres de fonctionnement des différents composants de uHistorian, notamment:
 
-- Création et modification des Modules
+- Création et modification des Dispositifs
 
 - Création et modification des Tags
 

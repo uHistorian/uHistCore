@@ -1,6 +1,6 @@
 # Paramètres généraux
 
-Le but de l'écran est de configurer les paramètres généraux de la passerelle uHistorian incluant les références du client (nom du client, coordonnées du site, etc.), les liens de communication externes, la surveillance des modules (*watchdog*) et certains paranmètre d’utilisation de uHistorian. Les interfaces (MQTT, OPC-UA, OpenWeather) se configurent dans la page [Interfaces](../interfaces/index.md).
+Le but de l'écran est de configurer les paramètres généraux de la passerelle uHistorian incluant les références du client (nom du client, coordonnées du site, etc.), les liens de communication externes, la surveillance des dispositifs (*watchdog*) et certains paranmètre d’utilisation de uHistorian. Les interfaces (MQTT, OPC-UA, OpenWeather) se configurent dans la page [Interfaces](../interfaces/index.md).
 
 ![Capture d’écran](../../assets/parametres-generaux/image-20220418-150658.png){ width=387 }
 
@@ -22,7 +22,7 @@ Cette section permet de définir le site ainsi que ses coordonnées.
 
 4.  Le champ “Tag préfixe” est composé d’un maximum de 5 caractères et sont apposés au début de chaque tag créé en mode “automatique”;
 
-5.  Le nombre de module maximum et le nombre de tag maximum qui peuvent être hébergés par la passerelle sont également affichés à l'écran;
+5.  Le nombre de dispositifs maximum et le nombre de tag maximum qui peuvent être hébergés par la passerelle sont également affichés à l'écran;
 
 6.  **Toujours cliquer sur le bouton de sauvegarde pour enregistrer les changements que vous avez apporter à l'écran**.
 
@@ -46,7 +46,7 @@ Ces champs contiennent les paramètres d'envois de courriel.
 
 ## Notifications sur les erreurs de fonctionnement du système (watchdog)
 
-Cette section permet de configurer l'utilitaire de notifications des erreurs (SC-Watchdog).  Cette fonction surveille les erreurs de système et envoi un courriel aux destinataires qui sont marqués pour recevoir les messages d'erreur. De plus, la fonction Watchdog surveille la communication avec les modules “actif” de collecte de données et envois un courriel lorsque la communication est compromise et renvoi un message tant et aussi longtemps que le module n’est pas de retour.
+Cette section permet de configurer l'utilitaire de notifications des erreurs (SC-Watchdog).  Cette fonction surveille les erreurs de système et envoi un courriel aux destinataires qui sont marqués pour recevoir les messages d'erreur. De plus, la fonction Watchdog surveille la communication avec les dispositifs “actifs” de collecte de données et envois un courriel lorsque la communication est compromise et renvoi un message tant et aussi longtemps que le dispositif n’est pas de retour.
 
 ![Capture d’écran](../../assets/parametres-generaux/image-20220419-010246.png){ width=340 }
 
@@ -56,9 +56,9 @@ Cette section permet de configurer l'utilitaire de notifications des erreurs (SC
 
 3.  SMS Topic:  Message du message texte SMS;
 
-4.  Fréquence d'exécution:  Fréquence en minutes pour la surveillance des Modules et des Tags;
+4.  Fréquence d'exécution:  Fréquence en minutes pour la surveillance des Dispositifs et des Tags;
 
-5.  Valider Modules:  Option pour la surveillance des Modules. On peut vouloir cesser la surveillance des Modules si ces derniers sont sur le réseau cellulaire ou qu'aucun module de mesure n’est installé dans le système.
+5.  Valider Dispositifs:  Option pour la surveillance des Dispositifs. On peut vouloir cesser la surveillance des Dispositifs si ces derniers sont sur le réseau cellulaire ou qu'aucun dispositif de mesure n’est installé dans le système.
 
 6.  Valider Tags:  Option pour la surveillance des Tags.
 
