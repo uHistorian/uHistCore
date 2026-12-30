@@ -6,7 +6,7 @@ Once a device is connected to your wireless or wired network, or directly to the
 
 The following screen gives an overview of the device management display.
 
-![Screenshot](../../assets-en/devices/devices-overview.png){ width=700 }
+[![Devices page, with the list, a device and one of its sensors](../../assets-en/devices/devices-overview.png){ width=700 }](../../assets-en/devices/devices-overview.png)
 
 The device configuration features are:
 
@@ -48,7 +48,7 @@ To activate or deactivate a device:
 
 2.  Click the **Active** checkbox to activate (checked) or deactivate the device, then click the floppy disk icon to save:
 
-![Screenshot](../../assets-en/devices/device-active.png){ width=711 }
+![Active check box and save button of a device](../../assets-en/devices/device-active.png){ width=700 }
 
 !!! info
 
@@ -60,7 +60,7 @@ To activate or deactivate a device:
 
 2.  To add a new device, click the "+" button at the bottom of the device tree:
 
-    ![Screenshot](../../assets-en/devices/device-add-button.png){ width=136 }
+    ![Button that adds a device, below the list](../../assets-en/devices/device-add-button.png){ width=382 }
 
 3.  The function displays empty fields in the right-hand panel for configuring the new device;
 
@@ -80,13 +80,13 @@ To activate or deactivate a device:
 
 11. Click the floppy disk icon at the top right of the panel to save the new device's information:
 
-    ![Screenshot](../../assets-en/devices/device-save.png){ width=442 }
+    ![Form of a new device and save button](../../assets-en/devices/device-save.png){ width=700 }
 
 12. The new device appears in the device tree.
 
 If a value is refused, the form stays on screen and the problem is shown in red:
 
-![Screenshot](../../assets-en/devices/device-form-error.png){ width=600 }
+![Errors shown in red above the form](../../assets-en/devices/device-form-error.png){ width=700 }
 
 The possible messages are:
 
@@ -123,13 +123,13 @@ Below the form are also the date of the device's last connection and the date of
 
 1.  Select the device and click the add-sensor button located on the device's row on the right:
 
-    ![Screenshot](../../assets-en/devices/sensor-add-button.png){ width=204 }
+    ![Button that adds a sensor, on the row of the device](../../assets-en/devices/sensor-add-button.png){ width=382 }
 
 2.  A new sensor named "Nouvelle sonde (*device*, *sensor*)" appears under the selected device;
 
 3.  Click the new sensor and enter its parameters:
 
-    ![Screenshot](../../assets-en/devices/sensor-form.png){ width=442 }
+    ![Form of a sensor](../../assets-en/devices/sensor-form.png){ width=700 }
 
     1.  The sensor name (see the device documentation)
 
@@ -165,7 +165,7 @@ Below the form are also the date of the device's last connection and the date of
 
 1.  To remove a device, select it and click the trash can in the device panel;
 
-    ![Screenshot](../../assets-en/devices/device-trash.png){ width=700 }
+    ![Trash can of the device panel](../../assets-en/devices/device-trash.png){ width=700 }
 
 2.  A message asks you to confirm the deletion of the device;
 
@@ -177,7 +177,7 @@ Below the form are also the date of the device's last connection and the date of
 
 1.  To remove a sensor, select it and click the trash can in the sensor panel;
 
-    ![Screenshot](../../assets-en/devices/sensor-trash.png){ width=700 }
+    ![Trash can of the sensor panel](../../assets-en/devices/sensor-trash.png){ width=700 }
 
 2.  A message asks you to confirm the deletion of the sensor;
 
@@ -193,7 +193,7 @@ Below the form are also the date of the device's last connection and the date of
 
 1.  Enter the device or sensor to find in the search box. The search value can be only part of the device or sensor description:
 
-    ![Screenshot](../../assets-en/devices/device-search.png){ width=374 }
+    ![Search for a device or a sensor](../../assets-en/devices/device-search.png){ width=382 }
 
 2.  The device or sensor is automatically selected and its properties are displayed on screen.
 
