@@ -68,6 +68,7 @@ plugins:
             "Eventview": Eventview
             "Maintenance": Maintenance
             "Changement de mot de passe": Changing a password
+            "Métriques du serveur": Server metrics
 
 markdown_extensions:
   - admonition
@@ -111,3 +112,4 @@ nav:
       - "Maintenance":
           - manuel-d-utilisation/maintenance/index.md
           - "Changement de mot de passe": manuel-d-utilisation/maintenance/changement-de-mot-de-passe.md
+          - "Métriques du serveur": manuel-d-utilisation/maintenance/metriques-du-serveur.md

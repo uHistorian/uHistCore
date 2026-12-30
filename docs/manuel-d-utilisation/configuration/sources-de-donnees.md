@@ -33,7 +33,7 @@ Cette page montre les sources disponibles et permet d'en ajouter. La plupart des
 | `OPCUA` | Serveur OPC UA, par l'interface [OPC-UA](../interfaces/opc-ua/index.md) | Oui |
 | `MQTT` | Broker MQTT, par l'interface [MQTT](../interfaces/mqtt/index.md) | Oui |
 | `OpenWeather` | Conditions météo, par l'interface [OpenWeather](../interfaces/openweather.md) | Oui |
-| `ServerMetrics` | État du serveur uHistorian (processeur, mémoire, disque) | Oui |
+| `ServerMetrics` | État du serveur uHistorian : voir [Métriques du serveur](../maintenance/metriques-du-serveur.md) | Oui |
 
 Une source **réservée** est utilisée par les programmes de uHistorian, qui la cherchent par son nom. Elle ne peut être ni renommée ni supprimée.
 
