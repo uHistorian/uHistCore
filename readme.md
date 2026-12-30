@@ -22,7 +22,7 @@ This repository contains the **core** of the platform.
 - **Data acquisition** from devices and sensors, organized as tags and tag groups
 - **Archiving** of measured and calculated values
 - **Notifications and event management** with configurable conditions and messages
-- **Industrial interfaces**: OPC-UA (client and server), RS-485 devices such as LiDAR
+- **Industrial interfaces**: OPC-UA (client and server), MQTT, OpenWeather
 - **Visualization** on the web and on iOS
 - **Access control** with user accounts and security settings
 
