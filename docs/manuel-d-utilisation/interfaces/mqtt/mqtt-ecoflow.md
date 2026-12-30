@@ -17,21 +17,59 @@ Il faut avoir :
 
 1.  Ouvrir la plateforme de développeur d'EcoFlow, <https://developer.ecoflow.com/us>, cliquer sur **Become a Developer** et demander l'accès avec le compte EcoFlow auquel les batteries sont liées ;
 
-2.  Une fois l'accès accordé, créer les clés `accessKey` et `secretKey` sur la plateforme. Les garder secrètes : elles donnent accès aux batteries. Elles ne s'inscrivent pas dans uHistorian ;
+2.  Une fois l'accès accordé, cliquer sur **IoT Background**, puis sur **Create AccessKey**. L'œil à droite de **SecretKey** l'affiche :
 
-3.  Avec ces clés, faire les deux requêtes suivantes à l'API d'EcoFlow :
+    [![Clés d'accès dans la plateforme de développeur d'EcoFlow](../../../assets/interfaces/mqtt/ecoflow-cles.png){ width=1000 }](../../../assets/interfaces/mqtt/ecoflow-cles.png)
 
-    | Requête | Ce qu'elle donne |
-    |---|---|
-    | `/iot-open/sign/device/list` | Les batteries du compte. Le **numéro de série** est dans `sn` |
-    | `/iot-open/sign/certification` | Le **compte MQTT** (`certificateAccount`) et son **mot de passe** (`certificatePassword`) |
+    Garder ces deux clés secrètes : elles donnent accès aux batteries. Elles ne s'inscrivent pas dans uHistorian ;
 
-La façon de faire ces requêtes est expliquée dans la [documentation d'EcoFlow](https://developer.ecoflow.com/us/document/introduction) (en anglais), à la page **General Information** : sections *HTTP access steps*, *Query the user's bound device list* et *MQTT certificate acquisition*.
+3.  Sur un poste Windows, ouvrir **PowerShell**, y coller le script suivant et appuyer sur **Entrée** ;
+
+4.  Entrer l'**AccessKey** et la **SecretKey** lorsqu'elles sont demandées.
+
+``` { .powershell .copy }
+& {
+    $api = 'https://api.ecoflow.com'
+    $accessKey = (Read-Host 'AccessKey').Trim()
+    $secure = Read-Host 'SecretKey' -AsSecureString
+    $secretKey = (New-Object Net.NetworkCredential '', $secure).Password.Trim()
+
+    function Get-EcoFlow($path) {
+        $nonce = Get-Random -Minimum 100000 -Maximum 999999
+        $time = [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()
+        $text = "accessKey=$accessKey&nonce=$nonce&timestamp=$time"
+        $hmac = New-Object Security.Cryptography.HMACSHA256
+        $hmac.Key = [Text.Encoding]::UTF8.GetBytes($secretKey)
+        $hash = $hmac.ComputeHash([Text.Encoding]::UTF8.GetBytes($text))
+        $sign = [BitConverter]::ToString($hash).Replace('-', '').ToLower()
+        $headers = @{ accessKey = $accessKey; nonce = "$nonce"; timestamp = "$time"; sign = $sign }
+        $answer = Invoke-RestMethod -Uri "$api$path" -Headers $headers
+        if ($answer.code -ne '0') { throw "EcoFlow : $($answer.message) (code $($answer.code))" }
+        $answer.data
+    }
+
+    'Batteries du compte :'
+    Get-EcoFlow '/iot-open/sign/device/list' | Format-Table sn, deviceName, online | Out-String
+    'Compte MQTT :'
+    Get-EcoFlow '/iot-open/sign/certification' | Format-List certificateAccount, certificatePassword, url, port | Out-String
+}
+```
+
+Le script n'enregistre rien. Il affiche :
+
+| Résultat | À inscrire dans uHistorian |
+|---|---|
+| `sn` | Le **numéro de série** de chaque batterie : `DeviceID` et `Topic` |
+| `certificateAccount` | Le **compte MQTT** : `User` |
+| `certificatePassword` | Le **mot de passe** du compte MQTT : panneau **Mot de passe** |
+
+Le mot de passe reste visible à l'écran : fermer la fenêtre PowerShell après l'avoir copié.
 
 !!! note
 
     - La liste ne contient que les batteries liées directement au compte, pas celles qu'un autre utilisateur a partagées ;
-    - Le numéro de série seul se trouve aussi dans l'application EcoFlow. L'accès développeur reste nécessaire pour le compte MQTT.
+    - Le numéro de série se trouve aussi dans l'application mobile EcoFlow, sous **Paramètres | Caractéristiques techniques**, juste en dessous du nom de la batterie. L'accès développeur reste nécessaire pour le compte MQTT ;
+    - Le script utilise les requêtes *Query the user's bound device list* et *MQTT certificate acquisition*, décrites dans la [documentation d'EcoFlow](https://developer.ecoflow.com/us/document/introduction) (en anglais), à la page **General Information**.
 
 ## Configuration
 
@@ -100,6 +138,7 @@ Par exemple : `UH:EcoFlow-Delta2-NUMERO_DE_SERIE_1-outputWatts.pv`.
 
 | Situation | Cause probable |
 |---|---|
+| Le script répond « accessKey is invalid » | **AccessKey** inexacte ou supprimée dans la plateforme de développeur |
 | Le service s'arrête au démarrage | Compte ou mot de passe refusé par EcoFlow (voir la page **Messages**) |
 | Le service est en marche, mais aucun tag n'est créé | Appareil éteint ou hors ligne, `DeviceID` différent du numéro de série du topic, `MetricName` inexact, ou donnée que ce modèle de batterie ne fournit pas (ex. `outputWatts` pour une River 2) |
 | « Tag not created » dans la page **Messages** | `DeviceName` contient un espace, un accent ou un autre caractère refusé |
