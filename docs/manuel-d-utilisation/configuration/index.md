@@ -10,6 +10,8 @@ Les fonctions de configuration permettent de gérer les paramètres de fonctionn
 
 - Configuration générale
 
+- Gestion des Sources de données
+
 - Configuration de la sécurité et des accès aux applications
 
 L'écran suivant apparait avec toutes les fonctions de configuration:

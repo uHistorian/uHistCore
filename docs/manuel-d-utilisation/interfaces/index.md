@@ -51,7 +51,7 @@ Chaque ligne est une **instance** : une connexion, avec sa configuration, son mo
 | Champ | Description |
 |---|---|
 | Nom de l'instance | Nom unique, par exemple `MQTT_Chalet` : lettres sans accent, chiffres, `_` et `.` (pas en premier). Un nom créé avant cette règle peut être gardé tel quel |
-| Source de données | Type d'interface. Le choix fait apparaître les modes possibles et l'aide de la configuration |
+| Source de données | Type d'interface (voir [Sources de données](../configuration/sources-de-donnees.md)). Le choix fait apparaître les modes possibles et l'aide de la configuration |
 | Mode | Façon de fonctionner, expliquée dans la page de chaque interface |
 | Active | `Oui` pour une instance utilisée. Une instance inactive ne peut pas démarrer |
 | Service systemd | Nom du service sur le serveur. Le laisser vide : il est déduit du nom de l'instance (ex. `uhmqtt@MQTT_Chalet.service`) |

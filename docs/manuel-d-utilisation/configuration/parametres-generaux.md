@@ -1,6 +1,6 @@
 # Paramètres généraux
 
-Le but de l'écran est de configurer les paramètres généraux de la passerelle uHistorian incluant les références du client (nom du client, coordonnées du site, etc.), les liens de communication externes, la surveillance des dispositifs (*watchdog*) et certains paranmètre d’utilisation de uHistorian. Les interfaces (MQTT, OPC-UA, OpenWeather) se configurent dans la page [Interfaces](../interfaces/index.md).
+Le but de l'écran est de configurer les paramètres généraux de la passerelle uHistorian incluant les références du client (nom du client, coordonnées du site, etc.), les liens de communication externes, la surveillance des dispositifs (*watchdog*) et certains paranmètre d’utilisation de uHistorian. Les interfaces (MQTT, OPC-UA, OpenWeather) se configurent dans la page [Interfaces](../interfaces/index.md). Le menu **Sources de données** est décrit dans sa [propre page](sources-de-donnees.md).
 
 ![Capture d’écran](../../assets/parametres-generaux/image-20220418-150658.png){ width=387 }
 

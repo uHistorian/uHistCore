@@ -52,6 +52,7 @@ plugins:
             "Groupes de Tags": Tag Groups
             "Notifications et gestion des événements": Notifications and event management
             "Paramètres généraux": General settings
+            "Sources de données": Data sources
             "Messages": Messages
             "Sécurité": Security
             "Interfaces": Interfaces
@@ -89,6 +90,7 @@ nav:
           - "Groupes de Tags": manuel-d-utilisation/configuration/groupes-de-tags.md
           - "Notifications et gestion des événements": manuel-d-utilisation/configuration/notifications-et-gestion-des-evenements.md
           - "Paramètres généraux": manuel-d-utilisation/configuration/parametres-generaux.md
+          - "Sources de données": manuel-d-utilisation/configuration/sources-de-donnees.md
           - "Messages": manuel-d-utilisation/configuration/messages.md
           - "Sécurité": manuel-d-utilisation/configuration/securite.md
       - "Interfaces":
