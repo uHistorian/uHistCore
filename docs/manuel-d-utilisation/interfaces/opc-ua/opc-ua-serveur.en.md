@@ -1,37 +1,66 @@
 # OPC-UA - Server
 
-The OPC-UA server interface transmits data to OPC-UA clients for all the defined and active tags of the uHistorian database.
+The OPC-UA Server interface publishes the value of all the active tags (**Scan** set to `On`) of uHistorian, whatever their source. An OPC UA client can read them or subscribe to them, but not change them: they are **read-only**.
 
-The OPC-UA Server interface must be installed on the uHistorian server; it includes 2 client connections. Additional client connections can be added by purchasing a license extension. The OPC-UA server can feed up to 10 OPC-UA client connections.
+Adding an instance, the password and the service buttons are described on the [Interfaces](../index.md) page.
 
-Installing the OPC-UA server requires an installation license, which will be provided by uHistorian upon purchase of a license; you can request it at [info@uhistorian.com](mailto:info@uhistorian.com).
+## Configuration of the instance
 
-## Step-by-step guide
+Choose the `OPCUA` data source and the `server` mode. A single instance is enough.
 
-## Installation
+[![Form of the OPC-UA Server instance](../../../assets-en/interfaces/opc-ua-serveur/opcua-serveur-formulaire.png){ width=1000 }](../../../assets-en/interfaces/opc-ua-serveur/opcua-serveur-formulaire.png)
 
-An interface is installed using the Linux installer from a web link (package) provided by uHistorian technical support.
+Example:
 
-After installation, a record is inserted into the list of OPC interfaces installed on the uHistorian server.
+```json
+{
+    "Endpoint": "opc.tcp://0.0.0.0:48410/uhistorian/",
+    "Username": "opc_account",
+    "ScanRate": 1000
+}
+```
 
-The interface parameters must be configured (Main menu \| Configuration \| Settings, then select the **OPC-UA Interfaces** section).
+| Key | Required | Description |
+|---|---|---|
+| `Endpoint` | Yes | Listening address: `opc.tcp://0.0.0.0:<port>/<path>/`. Keep `0.0.0.0`: the server then answers on all its network addresses |
+| `Username` | No | Account that the clients must provide; its password is typed in the **Password** panel. Anonymous connections are then refused. Without `Username`, all the clients connect anonymously |
+| `ScanRate` | No | Update period of the published values, in milliseconds, from 100 to 3,600,000 (1000 by default) |
+| `SecurityMode` | No | `None` only |
 
-The connection parameters of this OPC Server instance must be configured. To do so, click the interface you want to modify and the parameters appear below it. When the changes are finished, click the save button.
+A tag that is added, or whose **Scan** is changed, is published or removed automatically, without restarting the service.
 
-The parameters that can be modified are:
+## Connecting a client
 
-1.  Address of the OPC server "end point" in the format **opc.tcp://**\<server IP address\>**/**
+| Client setting | Value |
+|---|---|
+| Address | `opc.tcp://<address of the uHistorian server>:48410/uhistorian/` (the port and the path of the `Endpoint`) |
+| Security | `None` |
+| Authentication | The account and the password of the instance, or anonymous if it has no account |
 
-2.  Indicator to connect with an account and a password. If the box is checked, you must provide the account and password configured on the OPC server, which must be supplied by the OPC client. <br>If the box is not checked, the connection is "anonymous".
+All the tags are in the **Objects | uHObject** folder and have their uHistorian name. A tag that has not received any value yet is published with the status `BadWaitingForInitialData`.
 
-Other protection mechanisms, such as HTTPS encryption and the use of certificates, are not supported by the current version of the uHistorian OPC Server.
+!!! warning
 
-## Testing with an OPC client on Windows
+    The port of the server must be open in the firewall of the uHistorian server: contact technical support. The exchanges are not encrypted: do not make this port accessible from the Internet.
 
-You can test that the OPC server works correctly using an OPC client on Windows. This tool lets you check that the OPC Server is configured correctly.
+## Testing with an OPC UA client on Windows
 
-The OPC Client from Integration Objects is easy to configure and works well. You can download it at [www.integrationobjects.com](http://www.integrationobjects.com).
+We recommend **Prosys OPC UA Browser**, available at <https://www.prosysopc.com/>. Other clients also work, such as the one from [Integration Objects](https://www.integrationobjects.com).
 
-Note that all the tags of the uHistorian server are under the same "topic" (uHObject) and are available to the connected OPC clients.
+1.  Create a connection to the address of the previous table, with the security `None`;
 
-When the connection to the OPC Server "endpoint" is configured, go to Objects \| uHObject and all the tags appear. Drag the tags you want to follow into the window on the right and you will see the values update along with their timestamps.
+2.  Provide the account and the password of the instance, if it has one;
+
+3.  Open **Objects | uHObject**: all the active tags appear:
+
+    [![uHistorian tags in Prosys OPC UA Browser](../../../assets/interfaces/opc-ua-serveur/prosys-browser.png){ width=1000 }](../../../assets/interfaces/opc-ua-serveur/prosys-browser.png)
+
+4.  Select the tags to follow: their values and their time are updated.
+
+## Common problems
+
+| Situation | Probable cause |
+|---|---|
+| The client does not connect | Service stopped, port closed in the firewall, or wrong address (do not use `0.0.0.0` in the client) |
+| The client is refused | Wrong account or password, anonymous connection although the instance has an account, or security other than `None` |
+| A tag does not appear | Its **Scan** is set to `Off` |
