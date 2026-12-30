@@ -1,6 +1,6 @@
 # MQTT - EcoFlow
 
-Le mode `ecoflow` de l'interface MQTT reçoit les données de batteries EcoFlow (ex. Delta 2, River 2) par le broker d'EcoFlow, sur Internet, et les enregistre dans des tags.
+Le mode `ecoflow` de l'interface MQTT reçoit les données de batteries EcoFlow (ex. Delta 2) par le broker d'EcoFlow, sur Internet, et les enregistre dans des tags.
 
 L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md) ; les notions de broker et de topic, dans la page [MQTT](index.md).
 
@@ -57,7 +57,7 @@ Exemple, où `NUMERO_DE_SERIE_1` et `NUMERO_DE_SERIE_2` sont à remplacer par le
         },
         {
             "DeviceID": "NUMERO_DE_SERIE_2",
-            "DeviceName": "River2",
+            "DeviceName": "Delta2_Garage",
             "Topic": "/open/{user}/NUMERO_DE_SERIE_2/quota",
             "MetricName": "outputWatts",
             "MetricUnit": "W"
@@ -81,7 +81,8 @@ Chaque élément de `Devices` est un appareil :
 !!! info
 
     - Une instance lit **une seule donnée par appareil**. Pour en lire une autre, ajouter une deuxième instance avec un autre `MetricName` ;
-    - Seules les données générales de l'appareil (messages `pdStatus` d'EcoFlow), comme `outputWatts`, peuvent être lues.
+    - Seules les données générales de l'appareil (messages `pdStatus` d'EcoFlow), comme `outputWatts`, peuvent être lues ;
+    - La puissance (`outputWatts`) est fournie par la Delta 2, mais pas par la River 2 pour l'instant.
 
 ## Les tags créés
 
@@ -100,5 +101,5 @@ Par exemple : `UH:EcoFlow-Delta2-NUMERO_DE_SERIE_1-outputWatts.pv`.
 | Situation | Cause probable |
 |---|---|
 | Le service s'arrête au démarrage | Compte ou mot de passe refusé par EcoFlow (voir la page **Messages**) |
-| Le service est en marche, mais aucun tag n'est créé | Appareil éteint ou hors ligne, `DeviceID` différent du numéro de série du topic, ou `MetricName` inexact |
+| Le service est en marche, mais aucun tag n'est créé | Appareil éteint ou hors ligne, `DeviceID` différent du numéro de série du topic, `MetricName` inexact, ou donnée que ce modèle de batterie ne fournit pas (ex. `outputWatts` pour une River 2) |
 | « Tag not created » dans la page **Messages** | `DeviceName` contient un espace, un accent ou un autre caractère refusé |
