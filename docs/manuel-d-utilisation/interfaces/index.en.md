@@ -8,6 +8,4 @@ The interfaces currently available are:
 
 - OPC-UA Client and Server interfaces
 
-- PC Info:  operational parameters about the computer running uHistorian (ex.: free memory, CPU usage, etc.)
-
 - OpenWeather: localized weather data site (with long/lat coordinates)
