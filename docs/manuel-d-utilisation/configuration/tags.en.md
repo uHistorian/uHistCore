@@ -70,7 +70,7 @@ The functions for configuring a tag are as follows:
 
 !!! info
 
-    Other data sources (Data Source) may be added when certain interfaces are present, such as OPC-UA Client and MQTT Client
+    Other data sources (Data Source) may be added when certain interfaces are present, such as OPC-UA Client and MQTT Client. See the [Data sources](sources-de-donnees.md) page.
 
 !!! info
 

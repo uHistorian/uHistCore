@@ -1,6 +1,6 @@
 # General settings
 
-The purpose of this screen is to configure the general settings of the uHistorian gateway, including the customer references (customer name, site details, etc.), the external communication links, the device monitoring (*watchdog*) and certain uHistorian usage parameters. Interfaces (MQTT, OPC-UA, OpenWeather) are configured on the [Interfaces](../interfaces/index.md) page.
+The purpose of this screen is to configure the general settings of the uHistorian gateway, including the customer references (customer name, site details, etc.), the external communication links, the device monitoring (*watchdog*) and certain uHistorian usage parameters. Interfaces (MQTT, OPC-UA, OpenWeather) are configured on the [Interfaces](../interfaces/index.md) page. The **Data sources** menu is described on its [own page](sources-de-donnees.md).
 
 ![Screenshot](../../assets-en/parametres-generaux/image-20220418-150658.png){ width=387 }
 

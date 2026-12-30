@@ -10,6 +10,8 @@ The configuration functions let you manage the operating parameters of the vario
 
 - General configuration
 
+- Managing Data sources
+
 - Security configuration and application access
 
 The following screen appears with all the configuration functions:
