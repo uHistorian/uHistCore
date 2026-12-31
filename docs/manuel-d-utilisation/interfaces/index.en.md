@@ -6,6 +6,7 @@ An interface receives data from an outside source, or sends data to it, and runs
 |---|---|
 | [MQTT](mqtt/index.md) | Receives the measurements published on an MQTT broker, for example by IoT devices |
 | [MQTT - EcoFlow](mqtt/mqtt-ecoflow.md) | Receives the data of EcoFlow batteries |
+| [OPC-UA](opc-ua/index.md) | Introduces the OPC UA standard and the difference between the client and the server |
 | [OPC-UA - Client](opc-ua/opc-ua-client.md) | Reads the values of an OPC UA server, for example a programmable controller |
 | [OPC-UA - Server](opc-ua/opc-ua-serveur.md) | Publishes the uHistorian tags to OPC UA clients |
 | [OpenWeather](openweather.md) | Reads the weather conditions of one or more locations |
