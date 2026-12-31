@@ -4,6 +4,20 @@ The data source of a tag tells where its values come from: the sensor of a devic
 
 This page shows the available sources and lets you add new ones. Most sites have nothing to change here: the sources supplied with uHistorian are enough.
 
+The sections of this page are as follows:
+
+- [The list of sources](#the-list-of-sources)
+
+- [The supplied sources](#the-supplied-sources)
+
+- [Add a source](#add-a-source)
+
+- [Edit a source](#edit-a-source)
+
+- [Delete a source](#delete-a-source)
+
+- [Error messages](#error-messages)
+
 ## The list of sources
 
 1.  Click **Settings** in the main menu. You need access to the configuration;
@@ -27,9 +41,9 @@ This page shows the available sources and lets you add new ones. Most sites have
 | Source | Where the values come from | Reserved |
 |---|---|---|
 | `Device` | Sensors of the [devices](devices.md) | Yes |
-| `Calculated` | Equation computed from other tags | Yes |
+| `Calculated` | [Equation](tags.md#tab-calculation) computed from other tags | Yes |
 | `External` | Program outside uHistorian, which writes the values itself | No |
-| `Totalizer` | Total of another tag (daily, monthly, etc.) | Yes |
+| `Totalizer` | [Total](tags.md#tab-totalizer) of another tag (daily, monthly, etc.) | Yes |
 | `OPCUA` | OPC UA server, through the [OPC-UA](../interfaces/opc-ua/index.md) interface | Yes |
 | `MQTT` | MQTT broker, through the [MQTT](../interfaces/mqtt/index.md) interface | Yes |
 | `OpenWeather` | Weather conditions, through the [OpenWeather](../interfaces/openweather.md) interface | Yes |

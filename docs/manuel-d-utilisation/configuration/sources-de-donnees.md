@@ -4,6 +4,20 @@ La source de données d'un tag indique d'où viennent ses valeurs : la sonde d'u
 
 Cette page montre les sources disponibles et permet d'en ajouter. La plupart des sites n'ont rien à y changer : les sources fournies avec uHistorian suffisent.
 
+Les sections de cette page sont les suivantes :
+
+- [La liste des sources](#la-liste-des-sources)
+
+- [Les sources fournies](#les-sources-fournies)
+
+- [Ajouter une source](#ajouter-une-source)
+
+- [Modifier une source](#modifier-une-source)
+
+- [Supprimer une source](#supprimer-une-source)
+
+- [Messages d'erreur](#messages-derreur)
+
 ## La liste des sources
 
 1.  Cliquer sur **Paramètres** dans le menu principal. Il faut avoir accès à la configuration ;
@@ -27,9 +41,9 @@ Cette page montre les sources disponibles et permet d'en ajouter. La plupart des
 | Source | D'où viennent les valeurs | Réservée |
 |---|---|---|
 | `Device` | Sondes des [dispositifs](devices.md) | Oui |
-| `Calculated` | Équation calculée à partir d'autres tags | Oui |
+| `Calculated` | [Équation](tags.md#onglet-calcul) calculée à partir d'autres tags | Oui |
 | `External` | Programme extérieur à uHistorian, qui écrit lui-même les valeurs | Non |
-| `Totalizer` | Total d'un autre tag (quotidien, mensuel, etc.) | Oui |
+| `Totalizer` | [Total](tags.md#onglet-totalisateur) d'un autre tag (quotidien, mensuel, etc.) | Oui |
 | `OPCUA` | Serveur OPC UA, par l'interface [OPC-UA](../interfaces/opc-ua/index.md) | Oui |
 | `MQTT` | Broker MQTT, par l'interface [MQTT](../interfaces/mqtt/index.md) | Oui |
 | `OpenWeather` | Conditions météo, par l'interface [OpenWeather](../interfaces/openweather.md) | Oui |
