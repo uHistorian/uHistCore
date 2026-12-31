@@ -72,7 +72,7 @@ Les champs suivant permettent de paramétriser les événements créés par les 
 
 1.  Exécution au début: Fonction programmée dans le module Python NotifLib.py qui se trouve dans le répertoire /UHist/BIN/Lib. La fonction est éxécutée au moment exacte où la notification est lancée;
 
-2.  Exécution au début: Fonction programmée dans le module Python NotifLib.py et qui est éxécutée au moment exacte où la notification est terminée;
+2.  Exécution à la fin: Fonction programmée dans le module Python NotifLib.py et qui est éxécutée au moment exacte où la notification est terminée;
 
 3.  Type d'événement: On peut apposer un type d'événement afin de paramétrer la recherche des événements. La liste des types d'événement est mis à jour dans la table EventType dans SQL Server;
 
