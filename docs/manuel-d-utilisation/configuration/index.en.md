@@ -6,11 +6,15 @@ The configuration functions let you manage the operating parameters of the vario
 
 - Creating and editing [Tags](tags.md)
 
+- Creating and editing [Tag Groups](groupes-de-tags.md)
+
 - Creating and editing [Notifications](notifications-et-gestion-des-evenements.md)
 
 - [General configuration](parametres-generaux.md)
 
 - Managing [Data sources](sources-de-donnees.md)
+
+- Viewing [Messages](messages.md)
 
 - [Security configuration](securite.md) and application access
 
