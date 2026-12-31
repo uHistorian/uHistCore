@@ -4,6 +4,16 @@ L'interface OPC-UA Serveur publie la valeur de tous les tags actifs (**Scan** à
 
 L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md).
 
+Les sections de cette page sont les suivantes :
+
+- [Configuration de l'instance](#configuration-de-linstance)
+
+- [Connexion d'un client](#connexion-dun-client)
+
+- [Essais avec un client OPC UA sur Windows](#essais-avec-un-client-opc-ua-sur-windows)
+
+- [Problèmes fréquents](#problemes-frequents)
+
 ## Configuration de l'instance
 
 Choisir la source de données `OPCUA` et le mode `server`. Une seule instance suffit.

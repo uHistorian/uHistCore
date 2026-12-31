@@ -4,6 +4,26 @@ MQTT est un protocole de messagerie léger, très utilisé par les appareils IoT
 
 Une instance se connecte à **un seul** broker. L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md).
 
+Les sections de cette page sont les suivantes :
+
+- [Les modes](#les-modes)
+
+- [Configuration](#configuration)
+
+- [Les topics](#les-topics)
+
+- [Les tags créés](#les-tags-crees)
+
+- [Mode autodevice](#mode-autodevice)
+
+    - [DeviceSections](#devicesections)
+
+    - [À savoir](#a-savoir)
+
+- [Topics communs entre instances](#topics-communs-entre-instances)
+
+- [Problèmes fréquents](#problemes-frequents)
+
 ## Les modes
 
 | Mode | Utilisation |

@@ -4,6 +4,18 @@ Le mode `ecoflow` de l'interface MQTT reçoit les données de batteries EcoFlow 
 
 L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md) ; les notions de broker et de topic, dans la page [MQTT](index.md).
 
+Les sections de cette page sont les suivantes :
+
+- [Avant de commencer](#avant-de-commencer)
+
+    - [Obtenir l'accès développeur et les numéros de série](#obtenir-lacces-developpeur-et-les-numeros-de-serie)
+
+- [Configuration](#configuration)
+
+- [Les tags créés](#les-tags-crees)
+
+- [Problèmes fréquents](#problemes-frequents)
+
 ## Avant de commencer
 
 Il faut avoir :

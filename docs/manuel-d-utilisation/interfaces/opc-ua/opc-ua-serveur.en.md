@@ -4,6 +4,16 @@ The OPC-UA Server interface publishes the value of all the active tags (**Scan**
 
 Adding an instance, the password and the service buttons are described on the [Interfaces](../index.md) page.
 
+The sections of this page are as follows:
+
+- [Configuration of the instance](#configuration-of-the-instance)
+
+- [Connecting a client](#connecting-a-client)
+
+- [Testing with an OPC UA client on Windows](#testing-with-an-opc-ua-client-on-windows)
+
+- [Common problems](#common-problems)
+
 ## Configuration of the instance
 
 Choose the `OPCUA` data source and the `server` mode. A single instance is enough.

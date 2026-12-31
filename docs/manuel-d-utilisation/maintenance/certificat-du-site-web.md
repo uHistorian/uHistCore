@@ -4,6 +4,18 @@ Le site uHistorian utilise une connexion sécurisée (HTTPS) avec un certificat 
 
 Le certificat s'installe une seule fois par poste Windows ou par iPhone. L'application [Dataview sur iPhone](../visualisation/dataview-sur-iphone.md) en a besoin aussi.
 
+Les sections de cette page sont les suivantes :
+
+- [Récupérer le certificat](#recuperer-le-certificat)
+
+- [Vérifier le certificat](#verifier-le-certificat)
+
+- [Installer le certificat dans Windows](#installer-le-certificat-dans-windows)
+
+- [Installer le certificat sur un iPhone](#installer-le-certificat-sur-un-iphone)
+
+- [En cas de problème](#en-cas-de-probleme)
+
 ## Récupérer le certificat
 
 Le certificat est sur le serveur uHistorian :

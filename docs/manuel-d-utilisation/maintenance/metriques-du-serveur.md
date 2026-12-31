@@ -4,6 +4,20 @@ uHistorian mesure chaque minute l'état du serveur sur lequel il est installé :
 
 Il n'y a rien à configurer pour les mesures : elles sont prises automatiquement. Seules les alertes sont à activer.
 
+Les sections de cette page sont les suivantes :
+
+- [Les six mesures](#les-six-mesures)
+
+- [Voir les mesures dans Dataview](#voir-les-mesures-dans-dataview)
+
+    - [Interpréter les courbes](#interpreter-les-courbes)
+
+- [Recevoir une alerte](#recevoir-une-alerte)
+
+- [Savoir si les mesures s'arrêtent](#savoir-si-les-mesures-sarretent)
+
+- [Problèmes courants](#problemes-courants)
+
 ## Les six mesures
 
 | Tag | Mesure | Unité |

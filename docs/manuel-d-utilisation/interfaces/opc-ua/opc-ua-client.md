@@ -4,6 +4,20 @@ L'interface OPC-UA Client lit les données d'un serveur OPC UA et les enregistre
 
 Une instance se connecte à **un seul** serveur OPC UA : il faut donc une instance par serveur à lire. L'ajout d'une instance, le mot de passe et les boutons du service sont décrits dans la page [Interfaces](../index.md).
 
+Les sections de cette page sont les suivantes :
+
+- [Configuration de l'instance](#configuration-de-linstance)
+
+- [Configuration des tags](#configuration-des-tags)
+
+    - [Adresse OPC UA](#adresse-opc-ua)
+
+    - [À savoir](#a-savoir)
+
+- [Problèmes fréquents](#problemes-frequents)
+
+- [Essais avec un simulateur](#essais-avec-un-simulateur)
+
 ## Configuration de l'instance
 
 Choisir la source de données `OPCUA`, puis le mode :

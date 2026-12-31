@@ -4,6 +4,20 @@ The OPC-UA Client interface reads the data of an OPC UA server and records it in
 
 An instance connects to **only one** OPC UA server: you therefore need one instance per server to read. Adding an instance, the password and the service buttons are described on the [Interfaces](../index.md) page.
 
+The sections of this page are as follows:
+
+- [Configuration of the instance](#configuration-of-the-instance)
+
+- [Configuration of the tags](#configuration-of-the-tags)
+
+    - [OPC UA address](#opc-ua-address)
+
+    - [Good to know](#good-to-know)
+
+- [Common problems](#common-problems)
+
+- [Testing with a simulator](#testing-with-a-simulator)
+
 ## Configuration of the instance
 
 Choose the `OPCUA` data source, then the mode:

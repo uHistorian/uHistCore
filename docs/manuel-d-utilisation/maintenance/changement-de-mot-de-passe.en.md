@@ -2,6 +2,14 @@
 
 Each user can change their own password from the uHistorian home page.
 
+The sections of this page are as follows:
+
+- [Changing your password](#changing-your-password)
+
+- [Password rules](#password-rules)
+
+- [Resetting a lost password](#resetting-a-lost-password)
+
 ## Changing your password
 
 1.  At the top of the home page, click **Password**.

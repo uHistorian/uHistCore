@@ -2,6 +2,14 @@
 
 Chaque utilisateur peut changer son propre mot de passe à partir de la page d’accueil d’uHistorian.
 
+Les sections de cette page sont les suivantes :
+
+- [Changer son mot de passe](#changer-son-mot-de-passe)
+
+- [Règles à respecter](#regles-a-respecter)
+
+- [Réinitialiser un mot de passe perdu](#reinitialiser-un-mot-de-passe-perdu)
+
 ## Changer son mot de passe
 
 1.  Dans le haut de la page d’accueil, cliquer sur **Mot de passe**.

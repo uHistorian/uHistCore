@@ -17,6 +17,26 @@ They are all configured in the same way, on the **Interfaces** page of the site.
 
     The program of each interface is installed on the uHistorian server by technical support. After that, everything is done on the **Interfaces** page.
 
+The sections of this page are as follows:
+
+- [The list of interfaces](#the-list-of-interfaces)
+
+- [Add an instance](#add-an-instance)
+
+    - [The fields](#the-fields)
+
+- [The configuration (JSON)](#the-configuration-json)
+
+- [Password](#password)
+
+- [Service](#service)
+
+- [Edit an instance](#edit-an-instance)
+
+- [Delete an instance](#delete-an-instance)
+
+- [Monitor an interface](#monitor-an-interface)
+
 ## The list of interfaces
 
 Click **Interfaces** in the main menu. You need access to the configuration.

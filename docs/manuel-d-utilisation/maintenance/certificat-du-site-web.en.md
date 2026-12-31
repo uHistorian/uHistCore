@@ -4,6 +4,18 @@ The uHistorian site uses a secure connection (HTTPS) with a self-signed certific
 
 The certificate is installed only once on each Windows computer or iPhone. The [Dataview on iPhone](../visualisation/dataview-sur-iphone.md) application needs it too.
 
+The sections of this page are as follows:
+
+- [Getting the certificate](#getting-the-certificate)
+
+- [Verifying the certificate](#verifying-the-certificate)
+
+- [Installing the certificate in Windows](#installing-the-certificate-in-windows)
+
+- [Installing the certificate on an iPhone](#installing-the-certificate-on-an-iphone)
+
+- [Troubleshooting](#troubleshooting)
+
 ## Getting the certificate
 
 The certificate is on the uHistorian server:

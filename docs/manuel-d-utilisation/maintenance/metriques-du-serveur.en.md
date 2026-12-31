@@ -4,6 +4,20 @@ Every minute, uHistorian measures the state of the server it is installed on: pr
 
 There is nothing to configure for the measurements: they are taken automatically. Only the alerts have to be activated.
 
+The sections of this page are as follows:
+
+- [The six measurements](#the-six-measurements)
+
+- [View the measurements in Dataview](#view-the-measurements-in-dataview)
+
+    - [Interpret the curves](#interpret-the-curves)
+
+- [Receive an alert](#receive-an-alert)
+
+- [Know when the measurements stop](#know-when-the-measurements-stop)
+
+- [Common problems](#common-problems)
+
 ## The six measurements
 
 | Tag | Measurement | Unit |

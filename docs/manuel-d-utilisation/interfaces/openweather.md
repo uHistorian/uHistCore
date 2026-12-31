@@ -4,6 +4,22 @@ L'interface OpenWeather lit les conditions météo actuelles auprès du service 
 
 L'ajout d'une instance, la saisie du mot de passe et les boutons du service sont décrits dans la page [Interfaces](index.md).
 
+Les sections de cette page sont les suivantes :
+
+- [Clé d'API](#cle-dapi)
+
+- [Configuration](#configuration)
+
+    - [Validation de la configuration](#validation-de-la-configuration)
+
+- [Informations disponibles](#informations-disponibles)
+
+- [Les tags créés](#les-tags-crees)
+
+- [Une ou plusieurs instances ?](#une-ou-plusieurs-instances)
+
+- [Problèmes fréquents](#problemes-frequents)
+
 ## Clé d'API
 
 L'interface a besoin d'une clé d'API d'OpenWeather :

@@ -17,6 +17,26 @@ Toutes se configurent de la même façon, dans la page **Interfaces** du site. C
 
     Le programme de chaque interface est installé sur le serveur uHistorian par le support technique. Ensuite, tout se fait dans la page **Interfaces**.
 
+Les sections de cette page sont les suivantes :
+
+- [La liste des interfaces](#la-liste-des-interfaces)
+
+- [Ajouter une instance](#ajouter-une-instance)
+
+    - [Les champs](#les-champs)
+
+- [La configuration (JSON)](#la-configuration-json)
+
+- [Mot de passe](#mot-de-passe)
+
+- [Service](#service)
+
+- [Modifier une instance](#modifier-une-instance)
+
+- [Supprimer une instance](#supprimer-une-instance)
+
+- [Suivre une interface](#suivre-une-interface)
+
 ## La liste des interfaces
 
 Cliquer sur **Interfaces** dans le menu principal. Il faut avoir accès à la configuration.

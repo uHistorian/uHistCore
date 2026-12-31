@@ -4,6 +4,22 @@ The OpenWeather interface reads the current weather conditions from the [OpenWea
 
 Adding an instance, typing the password and the service buttons are described on the [Interfaces](index.md) page.
 
+The sections of this page are as follows:
+
+- [API key](#api-key)
+
+- [Configuration](#configuration)
+
+    - [Validation of the configuration](#validation-of-the-configuration)
+
+- [Available information](#available-information)
+
+- [The tags created](#the-tags-created)
+
+- [One instance or several?](#one-instance-or-several)
+
+- [Common problems](#common-problems)
+
 ## API key
 
 The interface needs an OpenWeather API key:
