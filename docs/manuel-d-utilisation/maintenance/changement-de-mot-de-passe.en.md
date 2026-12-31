@@ -47,8 +47,6 @@ A lost password, even an administrator's, is reset directly on the uHistorian Li
     sudo -u www-data /UHist/WEB/venv/bin/python manage.py changepassword username
     ```
 
-    If the file `/UHist/WEB/venv/bin/python` does not exist on the server, use `/opt/uhistorian/venv/web/bin/python` instead.
-
 4.  Enter the new password, then enter it again. Nothing is displayed while you type; this is normal. The same rules apply.
 
 5.  The message `Password changed successfully` confirms the change. The user can sign in right away with the new password.

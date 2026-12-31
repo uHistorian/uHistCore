@@ -47,8 +47,6 @@ Un mot de passe perdu, même celui d’un administrateur, se réinitialise direc
     sudo -u www-data /UHist/WEB/venv/bin/python manage.py changepassword utilisateur
     ```
 
-    Si le fichier `/UHist/WEB/venv/bin/python` n’existe pas sur le serveur, utiliser plutôt `/opt/uhistorian/venv/web/bin/python`.
-
 4.  Entrer le nouveau mot de passe, puis l’entrer de nouveau. Rien ne s’affiche pendant la saisie, c’est normal. Les mêmes règles s’appliquent.
 
 5.  Le message `Password changed successfully` confirme le changement. L’utilisateur peut se connecter tout de suite avec le nouveau mot de passe.
