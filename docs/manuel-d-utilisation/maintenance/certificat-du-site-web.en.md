@@ -2,7 +2,7 @@
 
 The uHistorian site uses a secure connection (HTTPS) with a self-signed certificate, created on your server. Until this certificate is installed on a computer, the browser shows a warning, for example "Your connection is not private".
 
-The certificate is installed only once on each Windows computer.
+The certificate is installed only once on each Windows computer or iPhone. The [Dataview on iPhone](../visualisation/dataview-sur-iphone.md) application needs it too.
 
 ## Getting the certificate
 
@@ -58,6 +58,24 @@ You must be an administrator of the computer.
 
     Firefox may need its own import: in its settings, search for "certificates", click **View Certificates**, then import the file in the **Authorities** tab.
 
+## Installing the certificate on an iPhone
+
+First get and [verify the certificate](#verifying-the-certificate) on a computer.
+
+1.  Send the file `uhistorian.crt` to the iPhone, for example as an email attachment, then open it on the iPhone;
+
+2.  Open **Settings**, tap **Profile Downloaded**, then **Install**, and follow the instructions. Do it within 8 minutes: after that, the iPhone deletes the profile and you must open the file again;
+
+3.  In **Settings**, open **General**, **About**, then **Certificate Trust Settings**;
+
+4.  Under **Enable full trust for root certificates**, turn on the uHistorian certificate;
+
+5.  Open the uHistorian site in Safari. No warning should appear.
+
+!!! info
+
+    The menu names may vary slightly with the iOS version. Apple describes these steps in [Install a profile](https://support.apple.com/en-us/102400) and [Trust a certificate](https://support.apple.com/en-us/102390).
+
 ## Troubleshooting
 
 | Problem | Solution |
@@ -65,6 +83,7 @@ You must be an administrator of the computer.
 | "Permission denied" during the copy | Check the account and the password. If they are correct, ask the administrator for the file |
 | The warning remains after the installation | Close the browser completely, then check that the certificate is in **Trusted Root Certification Authorities** |
 | The warning remains with one address only | The certificate is valid only for the names and addresses written in it. To see them, open the file, **Details** tab, **Subject Alternative Name** field, and use one of them |
+| On an iPhone, the warning remains or the application does not connect | Check that full trust is turned on for the certificate (steps 3 and 4) |
 | The warning comes back on all computers | The certificate may have expired or been replaced. Get the new one and install it |
 
 To add an address to the certificate or renew it, contact technical support.

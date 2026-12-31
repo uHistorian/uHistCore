@@ -24,11 +24,11 @@ La première fois que vous actionner l'application, il faut remplir les champs q
 
 ![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-191447.png){ width=108 }
 
-1.  Entrez l'adresse url de la passerelle uHistorian dans le champ Passerelle.  Cette adresse vous sera donnée par l'administrateur uHistorian;
+1.  Entrez l'adresse url de la passerelle uHistorian dans le champ Passerelle.  Cette adresse vous sera donnée par l'administrateur uHistorian et commence par `https://`;
 
     ![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-191708.png){ width=1237 }
 
-2.  Entrez le numéro du port d'accès de données de la passerelle (4 ou 5 chiffres) qui vous est donné par l'administrateur uHistorian;
+2.  Entrez le numéro du port d'accès de données de la passerelle : `443`, sauf si l'administrateur uHistorian vous en donne un autre. Ce n'est pas le port du site web (`8443`);
 
 3.  Dans le champ suivant, entrez votre code d'utilisateur qui vous a été attribué par l'administrateur uHistorian;
 
@@ -47,6 +47,18 @@ La première fois que vous actionner l'application, il faut remplir les champs q
 !!! info
 
     Tous les paramètres de connexion sont sauvegardés sur votre iPhone et vous n'aurez pas besoin de les entrer de nouveau la prochaine fois que vous exécutez l'application.
+
+### « La passerelle uHistorian ne répond pas »
+
+Vérifier dans l'ordre :
+
+1.  Le port : `443` pour l'application. Le port `8443` est celui du site web et ne fonctionne pas ici ;
+
+2.  L'adresse de la passerelle : elle commence par `https://` et c'est un nom ou une adresse inscrits dans le certificat du serveur ;
+
+3.  Le certificat : il doit être installé sur l'iPhone et la confiance totale doit être activée. Voir [Certificat du site web](../maintenance/certificat-du-site-web.md#installer-le-certificat-sur-un-iphone) ;
+
+4.  Le réseau : ouvrir le site uHistorian dans Safari sur l'iPhone. S'il ne s'ouvre pas, l'iPhone n'atteint pas le serveur. Vérifier le Wi-Fi, ou essayer l'adresse IP du serveur au lieu de son nom.
 
 ## Navigation
 

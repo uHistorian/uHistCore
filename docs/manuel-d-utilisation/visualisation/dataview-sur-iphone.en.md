@@ -24,11 +24,11 @@ The first time you run the application, you must fill in the fields that let you
 
 ![Screenshot](../../assets-en/dataview-sur-iphone/image-20220526-191447.png){ width=108 }
 
-1.  Enter the URL of the uHistorian gateway in the Gateway field. This address will be given to you by the uHistorian administrator;
+1.  Enter the URL of the uHistorian gateway in the Gateway field. This address will be given to you by the uHistorian administrator and starts with `https://`;
 
     ![Screenshot](../../assets-en/dataview-sur-iphone/image-20220526-191708.png){ width=1237 }
 
-2.  Enter the data access port number of the gateway (4 or 5 digits) given to you by the uHistorian administrator;
+2.  Enter the data access port number of the gateway: `443`, unless the uHistorian administrator gives you another one. It is not the port of the website (`8443`);
 
 3.  In the next field, enter your user code assigned to you by the uHistorian administrator;
 
@@ -47,6 +47,18 @@ The first time you run the application, you must fill in the fields that let you
 !!! info
 
     All the connection parameters are saved on your iPhone, and you will not need to enter them again the next time you run the application.
+
+### "The uHistorian gateway is not responding"
+
+Check in this order:
+
+1.  The port: `443` for the application. Port `8443` is the one of the website and does not work here;
+
+2.  The gateway address: it starts with `https://` and is a name or an address written in the certificate of the server;
+
+3.  The certificate: it must be installed on the iPhone and full trust must be turned on. See [Website certificate](../maintenance/certificat-du-site-web.md#installing-the-certificate-on-an-iphone);
+
+4.  The network: open the uHistorian site in Safari on the iPhone. If it does not open, the iPhone cannot reach the server. Check the Wi-Fi, or try the IP address of the server instead of its name.
 
 ## Navigation
 
