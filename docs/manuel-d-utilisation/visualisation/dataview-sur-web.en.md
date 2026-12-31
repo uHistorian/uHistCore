@@ -2,9 +2,9 @@
 
 Dataview on Web lets you view your data and get the full value from it:
 
-- Lets you view up to 8 Tags on the same chart
+- Lets you view up to 8 [Tags](../configuration/tags.md) on the same chart
 
-- Access to real-time data coming from a device
+- Access to real-time data coming from a [device](../configuration/devices.md)
 
 - Saves the parameters of a display and lets you access it in a later session
 
@@ -17,6 +17,18 @@ Tags are searched in the database through "tag groups", which simplify the searc
 ## Step-by-step guide
 
 The functions of the application are as follows:
+
+- [Navigation](#navigation)
+
+    - [Tag display](#tag-display)
+
+    - [Adding and removing a tag from the display](#adding-and-removing-a-tag-from-the-display)
+
+- [Adding a display](#adding-a-display)
+
+- [Removing a display](#removing-a-display)
+
+- [Export to Excel](#export-to-excel)
 
 ## Navigation
 

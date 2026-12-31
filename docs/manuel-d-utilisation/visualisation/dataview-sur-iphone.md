@@ -6,6 +6,14 @@ Dataview sur iOS (iPhone) vous permet de visualiser vos données et d'en tirer t
 
 Les fonctions de l'application sont les suivantes:
 
+- [Installation](#installation)
+
+- [Paramètres de connexion](#parametres-de-connexion)
+
+    - [« La passerelle uHistorian ne répond pas »](#la-passerelle-uhistorian-ne-repond-pas)
+
+- [Navigation](#navigation)
+
 ## Installation
 
 L'application s'appelle **uHistorian Dataview**. Elle est en période d'essai et n'est pas encore offerte dans l'App Store: on l'installe avec **TestFlight**, l'application d'Apple pour les versions d'essai.

@@ -10,6 +10,14 @@ Dataview on iOS (iPhone) lets you view your data and get the full value from it.
 
 The functions of the application are as follows:
 
+- [Installation](#installation)
+
+- [Connection settings](#connection-settings)
+
+    - [The uHistorian gateway is not responding](#the-uhistorian-gateway-is-not-responding)
+
+- [Navigation](#navigation)
+
 ## Installation
 
 The application is called **uHistorian Dataview**. It is in a test period and is not yet available in the App Store: you install it with **TestFlight**, Apple's application for test versions.
