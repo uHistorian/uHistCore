@@ -10,17 +10,23 @@ Dataview on iOS (iPhone) lets you view your data and get the full value from it.
 
 The functions of the application are as follows:
 
-## Installing from the App Store
+## Installation
 
-The first step in using Dataview on your iPhone is to install it from Apple's App Store.
+The application is called **uHistorian Dataview**. It is in a test period and is not yet available in the App Store: you install it with **TestFlight**, Apple's application for test versions.
 
-1.  Tap the App Store icon on your iPhone, tap Search and type "simplicollect dataview" to find the application:
+1.  Ask your uHistorian administrator for an invitation;
 
-    ![Screenshot](../../assets-en/dataview-sur-iphone/image-20220526-191203.png){ width=102 }
+2.  Install **TestFlight** from the App Store;
 
-2.  Tap the Install button to download and install the application:
+3.  On the iPhone, open the invitation and accept it;
 
-3.  When the installation is finished, tap the Open button to run the application:
+4.  In TestFlight, tap **Install** next to uHistorian Dataview;
+
+5.  When the installation is finished, open the application.
+
+!!! info
+
+    A test version expires 90 days after it is released. If the application no longer opens, install the latest version from TestFlight.
 
 ## Connection settings
 
@@ -110,9 +116,9 @@ After the application is installed, you can start it and connect to the uHistori
 
     ![Selected tag (1) and Properties button (2)](../../assets/dataview-sur-iphone/bouton-proprietes.png){ width=250 }
 
-10. The display that appears shows all the parameters of the tag:
+10. The **Tag Détails** (tag details) screen appears and shows the parameters of the tag. They are described in the [Tags](../configuration/tags.md) page:
 
-    ![Screenshot](../../assets-en/dataview-sur-iphone/image2018-5-30-20-24-49.webp){ width=250 }
+    ![Tag Détails screen](../../assets/dataview-sur-iphone/details-du-tag.png){ width=250 }
 
 11. Tap the arrow at the top left to return to the main screen;
 

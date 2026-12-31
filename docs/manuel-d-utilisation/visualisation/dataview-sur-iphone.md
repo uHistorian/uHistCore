@@ -6,17 +6,23 @@ Dataview sur iOS (iPhone) vous permet de visualiser vos données et d'en tirer t
 
 Les fonctions de l'application sont les suivantes:
 
-## Installation à partir du App Store
+## Installation
 
-La première étape dans l'utilisation de Dataview sur votre iPhone est l'installation à partir du App Store d'Apple.
+L'application s'appelle **uHistorian Dataview**. Elle est en période d'essai et n'est pas encore offerte dans l'App Store: on l'installe avec **TestFlight**, l'application d'Apple pour les versions d'essai.
 
-1.  Cliquer l'icône App Store sur votre iPhone, cliquer sur le mode Rechercher et taper "simplicollect dataview" pour trouver l'application:
+1.  Demander une invitation à votre administrateur uHistorian;
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-191203.png){ width=102 }
+2.  Installer **TestFlight** à partir de l'App Store;
 
-2.  Cliquer sur le bouton Installer afin de charger et installer l'application:
+3.  Sur l'iPhone, ouvrir l'invitation et l'accepter;
 
-3.  Lorsque l'installation est terminée, cliquer sur le bouton Démarrer pour exécuter l'application:
+4.  Dans TestFlight, cliquer sur **Installer** à côté de uHistorian Dataview;
+
+5.  Lorsque l'installation est terminée, ouvrir l'application.
+
+!!! info
+
+    Une version d'essai expire 90 jours après sa mise en ligne. Si l'application ne s'ouvre plus, installer la version la plus récente à partir de TestFlight.
 
 ## Paramètres de connexion
 
@@ -104,9 +110,9 @@ Après que l'application est installée, on peut la démarrer et se connecter à
 
     ![Tag choisi (1) et bouton Propriétés (2)](../../assets/dataview-sur-iphone/bouton-proprietes.png){ width=250 }
 
-10. L'affichage qui apparait montre tous les paramètres du tag:
+10. L'écran **Tag Détails** apparait et montre les paramètres du tag. Ils sont décrits dans la page [Tags](../configuration/tags.md):
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image2018-5-30-20-24-49.webp){ width=250 }
+    ![Écran Tag Détails](../../assets/dataview-sur-iphone/details-du-tag.png){ width=250 }
 
 11. Cliquer sur la flèche en haut à gauche pour revenir à l'écran principal;
 
