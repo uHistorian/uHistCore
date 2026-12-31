@@ -161,5 +161,5 @@ The configuration and the password are lost. The tags and their history are kept
 | Service "failed", or stopped right after the start | Read the error on the **Messages** page, correct the configuration or the password, then **Restart** |
 | Password "not set" | Type it in the **Password** panel, then **Restart** |
 | Service "running", but no values | Check the address, the topics or the tags, and that **Scan** is `On` for the tags |
-| "HTTPS is required to type a password" | Open the site with an `https://` address |
+| "HTTPS is required to type a password" | Open the site with an `https://` address. If the browser shows a warning, see [Website certificate](../maintenance/certificat-du-site-web.md) |
 | "unknown state", or no button in the **Service** panel | Contact technical support |

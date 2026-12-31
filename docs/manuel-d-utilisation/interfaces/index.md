@@ -161,5 +161,5 @@ La configuration et le mot de passe sont perdus. Les tags et leur historique son
 | Service « en échec » ou arrêté juste après le démarrage | Lire l'erreur dans la page **Messages**, corriger la configuration ou le mot de passe, puis **Redémarrer** |
 | Mot de passe « non défini » | Le saisir dans le panneau **Mot de passe**, puis **Redémarrer** |
 | Service « en marche », mais aucune valeur | Vérifier l'adresse, les topics ou les tags, et que **Scan** est à `On` pour les tags |
-| « HTTPS requis pour saisir un mot de passe » | Ouvrir le site avec une adresse `https://` |
+| « HTTPS requis pour saisir un mot de passe » | Ouvrir le site avec une adresse `https://`. Si le navigateur affiche un avertissement, voir [Certificat du site web](../maintenance/certificat-du-site-web.md) |
 | « état inconnu », ou aucun bouton dans le panneau **Service** | Communiquer avec le support technique |

@@ -69,6 +69,7 @@ plugins:
             "Maintenance": Maintenance
             "Changement de mot de passe": Changing a password
             "Métriques du serveur": Server metrics
+            "Certificat du site web": Website certificate
 
 markdown_extensions:
   - admonition
@@ -113,3 +114,4 @@ nav:
           - manuel-d-utilisation/maintenance/index.md
           - "Changement de mot de passe": manuel-d-utilisation/maintenance/changement-de-mot-de-passe.md
           - "Métriques du serveur": manuel-d-utilisation/maintenance/metriques-du-serveur.md
+          - "Certificat du site web": manuel-d-utilisation/maintenance/certificat-du-site-web.md
