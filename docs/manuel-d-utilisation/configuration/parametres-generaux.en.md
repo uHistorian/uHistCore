@@ -8,6 +8,16 @@ The purpose of this screen is to configure the general settings of the uHistoria
 
 The functions for configuring the settings are as follows:
 
+- [Site definition and details](#site-definition-and-details)
+
+- [Email configuration](#email-configuration)
+
+- [System operating error notifications (watchdog)](#system-operating-error-notifications-watchdog)
+
+- [List of recipients](#list-of-recipients)
+
+    - [Remove a recipient](#remove-a-recipient)
+
 ## Site definition and details
 
 This section lets you define the site and its details.

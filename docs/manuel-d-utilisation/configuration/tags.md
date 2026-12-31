@@ -30,6 +30,28 @@ Pour avoir accès la la configuration, cliquer sur l'onglet Tag qui donne la lis
 
 Les fonctions pour la configuration d'un tag sont les suivantes:
 
+- [Ajouter un Tag](#ajouter-un-tag)
+
+    - [Onglet: Général](#onglet-general)
+
+    - [Onglet: Signal](#onglet-signal)
+
+    - [Onglet: Archive](#onglet-archive)
+
+    - [Onglet: Calcul](#onglet-calcul)
+
+    - [Éditeur d'équation](#editeur-dequation)
+
+    - [Onglet: Totalisateur](#onglet-totalisateur)
+
+- [Éditer un tag](#editer-un-tag)
+
+- [Cesser le balayage](#cesser-le-balayage)
+
+- [Effacer un tag](#effacer-un-tag)
+
+- [Rechercher un tag](#rechercher-un-tag)
+
 ## Ajouter un Tag
 
 1.  Pour ajouter un tag, cliquer sur le bouton **+** qui libèrera les champs de l'affichage.

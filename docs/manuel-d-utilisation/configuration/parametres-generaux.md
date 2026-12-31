@@ -8,6 +8,16 @@ Le but de l'écran est de configurer les paramètres généraux de la passerelle
 
 Les fonctions pour la configuration des paramètres de sont les suivantes:
 
+- [Définition et coordonnées du site](#definition-et-coordonnees-du-site)
+
+- [Configuration courriel](#configuration-courriel)
+
+- [Notifications sur les erreurs de fonctionnement du système (watchdog)](#notifications-sur-les-erreurs-de-fonctionnement-du-systeme-watchdog)
+
+- [Liste des destinataires](#liste-des-destinataires)
+
+    - [Retirer un destinataire](#retirer-un-destinataire)
+
 ## Définition et coordonnées du site
 
 Cette section permet de définir le site ainsi que ses coordonnées.

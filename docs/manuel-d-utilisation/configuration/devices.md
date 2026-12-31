@@ -40,6 +40,22 @@ Les caractéristiques de la configuration des dispositifs sont :
 
 Les fonctions pour la configuration d'un dispositif sont les suivantes.
 
+- [Activer un dispositif](#activer-un-dispositif)
+
+- [Insérer un nouveau dispositif](#inserer-un-nouveau-dispositif)
+
+- [Éditer un dispositif existant](#editer-un-dispositif-existant)
+
+- [Ajouter une sonde à un dispositif existant](#ajouter-une-sonde-a-un-dispositif-existant)
+
+- [Éditer une sonde existante](#editer-une-sonde-existante)
+
+- [Retirer un dispositif existant](#retirer-un-dispositif-existant)
+
+- [Retirer une sonde d'un dispositif existant](#retirer-une-sonde-dun-dispositif-existant)
+
+- [Rechercher un dispositif ou une sonde](#rechercher-un-dispositif-ou-une-sonde)
+
 ## Activer un dispositif
 
 Pour activer ou désactiver un dispositif :

@@ -16,6 +16,8 @@ There are 3 types of messages in uHistorian:
 
 The message search functions are as follows:
 
+- [Navigation](#navigation)
+
 ## Navigation
 
 The various fields of the display let you search the message log using search criteria.

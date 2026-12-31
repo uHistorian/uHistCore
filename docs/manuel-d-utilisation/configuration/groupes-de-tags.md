@@ -14,6 +14,12 @@ La liste à gauche de l'écran (1) contient les groupes de tags et la liste à d
 
 Les fonctions pour la configuration d'un groupe de tags sont les suivantes:
 
+- [Ajouter un groupe](#ajouter-un-groupe)
+
+- [Éditer un groupe](#editer-un-groupe)
+
+- [Effacer un groupe](#effacer-un-groupe)
+
 ## Ajouter un groupe
 
 1.  Cliquer sur le bouton **+** en bas dessous la liste de groupes;

@@ -8,6 +8,14 @@ Using uHistorian requires an account and a password in order to secure the use o
 
 The functions for configuring security are as follows:
 
+- [Navigation](#navigation)
+
+- [Create a user account](#create-a-user-account)
+
+- [Deactivate a user account](#deactivate-a-user-account)
+
+- [Delete a user account](#delete-a-user-account)
+
 ## Navigation
 
 1.  From the uHistorian main menu, click Security;

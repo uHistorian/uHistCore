@@ -40,6 +40,22 @@ The device configuration features are:
 
 The functions for configuring a device are as follows.
 
+- [Activate a device](#activate-a-device)
+
+- [Add a new device](#add-a-new-device)
+
+- [Edit an existing device](#edit-an-existing-device)
+
+- [Add a sensor to an existing device](#add-a-sensor-to-an-existing-device)
+
+- [Edit an existing sensor](#edit-an-existing-sensor)
+
+- [Remove an existing device](#remove-an-existing-device)
+
+- [Remove a sensor from an existing device](#remove-a-sensor-from-an-existing-device)
+
+- [Search for a device or a sensor](#search-for-a-device-or-a-sensor)
+
 ## Activate a device
 
 To activate or deactivate a device:

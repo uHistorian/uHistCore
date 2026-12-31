@@ -16,6 +16,8 @@ Il y a 3 types de messages dans uHistorian:
 
 Les fonctions de recherche des messages sont les suivantes:
 
+- [Navigation](#navigation)
+
 ## Navigation
 
 Les différents champs de l'affichage permettent de trouver dans le journal des messages avec des critères de recherche.
