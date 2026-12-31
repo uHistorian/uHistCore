@@ -1,6 +1,6 @@
 # Dataview sur iPhone
 
-Dataview sur iOS (iPhone) vous permet de visualiser vos données et d'en tirer toute la valeur.  L'application fonctionne partout où on peut se connecter à Internet ou à votre réseau local d'entreprise et permet de visualiser un tag à la fois pour une période de 2 heures, 8 heures, 24 heures et 72 heures;
+Dataview sur iOS (iPhone) vous permet de visualiser vos données et d'en tirer toute la valeur.  L'application fonctionne partout où on peut se connecter à Internet ou à votre réseau local d'entreprise et permet de visualiser un tag à la fois pour une période de 2 heures à 5 jours.
 
 ## Guide étape par étape
 
@@ -84,23 +84,19 @@ Après que l'application est installée, on peut la démarrer et se connecter à
 
     ![Tag choisi (1) et bouton Graphique (2)](../../assets/dataview-sur-iphone/bouton-graphique.png){ width=250 }
 
-6.  L'écran avec les données du tag apparait et montre la courbe pour les 2 dernières heures:
+6.  L'écran **Graphe** apparait et montre la courbe pour les 2 dernières heures:
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image2018-5-30-20-17-51.webp){ width=108 }
+    ![Écran Graphe : nom du tag (1), période (2), courbe (3) et flèche de retour (4)](../../assets/dataview-sur-iphone/graphique.png){ width=250 }
 
-7.  L'écran montre plusieurs informations:
+7.  L'écran montre:
 
-    - \(1\) le nom du tag
+    - \(1\) le nom du tag;
 
-    - \(2\) la valeur actuelle
+    - \(2\) le choix de la période: 2 heures, 8 heures, ou de 1 à 5 jours;
 
-    - \(3\) un indicateur qui montre si le tag est hors limite (voir configuration des limites dans la section Tag de SC-Config à ce lien)
+    - \(3\) la courbe des valeurs du tag. Faire glisser les doigts sur la courbe pour zoomer;
 
-    - \(4\) le graphique des valeurs du tag
-
-    - \(5\) sélecteur de fourchette de temps pour 2 heures, 8 heures, 24 heures et 72 heures
-
-    - \(6\) un bouton pour rafraichir les données de l'écran
+    - \(4\) la flèche de retour;
 
 8.  Cliquer sur la flèche en haut à gauche pour revenir à l'écran principal;
 

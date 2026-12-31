@@ -1,6 +1,6 @@
 # Dataview on iPhone
 
-Dataview on iOS (iPhone) lets you view your data and get the full value from it. The application works anywhere you can connect to the Internet or to your company's local network, and lets you view one tag at a time over a period of 2 hours, 8 hours, 24 hours or 72 hours;
+Dataview on iOS (iPhone) lets you view your data and get the full value from it. The application works anywhere you can connect to the Internet or to your company's local network, and lets you view one tag at a time over a period of 2 hours to 5 days.
 
 !!! info
 
@@ -90,23 +90,19 @@ After the application is installed, you can start it and connect to the uHistori
 
     ![Selected tag (1) and Chart button (2)](../../assets/dataview-sur-iphone/bouton-graphique.png){ width=250 }
 
-6.  The screen with the tag's data appears and shows the curve for the last 2 hours:
+6.  The **Graphe** (chart) screen appears and shows the curve for the last 2 hours:
 
-    ![Screenshot](../../assets-en/dataview-sur-iphone/image2018-5-30-20-17-51.webp){ width=108 }
+    ![Graphe screen: tag name (1), period (2), curve (3) and back arrow (4)](../../assets/dataview-sur-iphone/graphique.png){ width=250 }
 
-7.  The screen shows several pieces of information:
+7.  The screen shows:
 
-    - \(1\) the name of the tag
+    - \(1\) the name of the tag;
 
-    - \(2\) the current value
+    - \(2\) the choice of the period: 2 hours, 8 hours, or 1 to 5 days (`jr` means day);
 
-    - \(3\) an indicator that shows whether the tag is out of limits (see the configuration of limits in the Tag section of SC-Config at this link)
+    - \(3\) the curve of the tag's values. Slide your fingers on the curve to zoom;
 
-    - \(4\) the chart of the tag's values
-
-    - \(5\) time range selector for 2 hours, 8 hours, 24 hours and 72 hours
-
-    - \(6\) a button to refresh the data on the screen
+    - \(4\) the back arrow;
 
 8.  Tap the arrow at the top left to return to the main screen;
 
