@@ -1,6 +1,6 @@
 # Notifications et gestion des événements
 
-Les notifications nous avertissent si la valeur d’un Tag (c.-à-d. une valeur mesurée, calculée ou obtenue d'un système externe) dépasse des conditions spécifiques (ex.: l’humidité du sol est trop basse et ce sol est trop sec…).
+Les notifications nous avertissent si la valeur d’un [Tag](tags.md) (c.-à-d. une valeur mesurée, calculée ou obtenue d'un système externe) dépasse des conditions spécifiques (ex.: l’humidité du sol est trop basse et ce sol est trop sec…).
 
 Par exemple, on désire recevoir un avertissement par SMS si la température dans une serre dépasse 40 C ou que l'humidité du sol est moins que 30%.  Pour se faire, on peut créer une "Notifcation" dans uHistorian qui va surveiller ces valeurs en temps continu et nous alerter le cas échéant.
 
@@ -13,6 +13,22 @@ Consulter la documentation de gestion des événements pour plus d’information
 ## Guide étape par étape
 
 Les fonctions pour la configuration d'une notification sont les suivantes:
+
+- [Ajouter une notification](#ajouter-une-notification)
+
+- [Champs reliés à la gestion des événements](#champs-relies-a-la-gestion-des-evenements)
+
+- [Liste des destinataires](#liste-des-destinataires)
+
+- [Ajouter une condition](#ajouter-une-condition)
+
+    - [Activation de la notification](#activation-de-la-notification)
+
+    - [Exemples de courriel et de SMS](#exemples-de-courriel-et-de-sms)
+
+- [Éditer une Condition](#editer-une-condition)
+
+- [Effacer une notification](#effacer-une-notification)
 
 ## Ajouter une notification
 
@@ -64,7 +80,7 @@ Les champs suivant permettent de paramétriser les événements créés par les 
 
 ## Liste des destinataires
 
-On peut entrer les destinataires de la notification en choisissant le nom du destinataire dans une liste déroulante:La liste des destinataires provient de la section Paramètres dans laquelle les noms des destinataires sont gérés:
+On peut entrer les destinataires de la notification en choisissant le nom du destinataire dans une liste déroulante:La liste des destinataires provient de la section [Paramètres](parametres-generaux.md#liste-des-destinataires) dans laquelle les noms des destinataires sont gérés:
 
 1.  Choisir un destinataire dans la liste;Cliquer sur le bouton + à côté de la liste;
 

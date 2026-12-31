@@ -1,6 +1,6 @@
 # Notifications and event management
 
-Notifications alert us when the value of a Tag (i.e. a value that is measured, calculated or obtained from an external system) exceeds specific conditions (e.g. the soil humidity is too low and the soil is too dry…).
+Notifications alert us when the value of a [Tag](tags.md) (i.e. a value that is measured, calculated or obtained from an external system) exceeds specific conditions (e.g. the soil humidity is too low and the soil is too dry…).
 
 For example, you may want to receive an SMS warning if the temperature in a greenhouse exceeds 40 C or if the soil humidity falls below 30%. To do this, you can create a "Notification" in uHistorian that will monitor these values continuously and alert us when needed.
 
@@ -13,6 +13,22 @@ See the event management documentation for more information ([Event Viewer](../v
 ## Step-by-step guide
 
 The functions for configuring a notification are as follows:
+
+- [Add a notification](#add-a-notification)
+
+- [Fields related to event management](#fields-related-to-event-management)
+
+- [List of recipients](#list-of-recipients)
+
+- [Add a condition](#add-a-condition)
+
+    - [Activate the notification](#activate-the-notification)
+
+    - [Email and SMS examples](#email-and-sms-examples)
+
+- [Edit a condition](#edit-a-condition)
+
+- [Delete a notification](#delete-a-notification)
 
 ## Add a notification
 
@@ -64,7 +80,7 @@ The following fields let you configure the events created by notifications:
 
 ## List of recipients
 
-You can enter the recipients of the notification by choosing the recipient's name from a drop-down list. The list of recipients comes from the Settings section, in which the recipients' names are managed:
+You can enter the recipients of the notification by choosing the recipient's name from a drop-down list. The list of recipients comes from the [Settings](parametres-generaux.md#list-of-recipients) section, in which the recipients' names are managed:
 
 1.  Choose a recipient in the list; click the + button next to the list;
 
