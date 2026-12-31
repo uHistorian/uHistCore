@@ -1,67 +1,54 @@
 # Changement de mot de passe
 
-À partir de la page d’accueil d’uHistorian, il est possible de changer son mot de passe:
+Chaque utilisateur peut changer son propre mot de passe à partir de la page d’accueil d’uHistorian.
 
-![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171216.png){ width=272 }
+## Changer son mot de passe
 
-1.  Cliquer sur Mot de passe.
+1.  Dans le haut de la page d’accueil, cliquer sur **Mot de passe**.
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171047.png){ width=272 }
+    ![Page d’accueil, bouton Mot de passe](../../assets/changement-de-mot-de-passe/accueil.png){ width=720 }
 
-2.  Entrer votre nouveau mot de passe.
+2.  Entrer le nouveau mot de passe dans **Mot de passe**, puis l’entrer une deuxième fois dans **Confirme mot de passe**.
 
-3.  Entrer votre nouveau mot de passe une deuxième fois pour confirmer que vous avez bien entrer votre mot de passe.
+    ![Formulaire du nouveau mot de passe](../../assets/changement-de-mot-de-passe/nouveau-mot-de-passe.png){ width=720 }
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171252.png){ width=272 }
+3.  Cliquer sur **Appliquer**.
 
-4.  Cliquer sur Appliquer.
+Quand le nouveau mot de passe est enregistré, l’application revient à la page d’accueil.
 
-5.  L’application revient à l'écran d’Acceuil lorsque le nouveau mot de passe à été sauvegardé.
+## Règles à respecter
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171328.png){ width=272 }
+Le mot de passe doit :
 
-6.  Un message apparaîtreras si les mots de passe ne sont pas identiques.
+- contenir au moins 8 caractères ;
+- ne pas être composé uniquement de chiffres ;
+- ne pas être un mot de passe trop courant ;
+- ne pas trop ressembler au nom d’utilisateur, au prénom ou au nom.
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171359.png){ width=272 }
+Si une règle n’est pas respectée, ou si les deux mots de passe sont différents, un message en rouge l’indique et l’ancien mot de passe reste en vigueur.
 
-## Initialisation d’un mot de passe perdu
+![Message affiché quand les mots de passe ne sont pas identiques](../../assets/changement-de-mot-de-passe/message-erreur.png){ width=720 }
 
-Si un utilisateur à perdu son mot de passe, incluant le compte **admin**, et qu’il faut le réinitialiser, il faut ouvrir une session sur Windows ou Linux.
+## Réinitialiser un mot de passe perdu
 
-### Procédure dans Windows
+Un mot de passe perdu, même celui d’un administrateur, se réinitialise directement sur le serveur Linux d’uHistorian. Il faut un compte qui a le droit d’utiliser `sudo` ; sinon, communiquez avec le support technique.
 
-1.  Ouvrir une session sur la passerelle (voir la procédure au lien suivant: Session Windows 10 )
+1.  Ouvrir une session sur le serveur, par exemple avec SSH.
 
-2.  Dans WIndows, cliquez sur la “Loupe” dans le coin inférieur gauche et tapez la commande **cmd** pour ouvrir une fenêtre de commande
+2.  Aller dans le dossier du site web :
 
-3.  Au prompt, tapez la commande **\SCollect\WEB\SITE\StartVENV.bat** pour ouvrir l’environnement de développement
+    ```bash
+    cd /UHist/WEB/UHist
+    ```
 
-4.  Tapez la commande **cd \SCollect\WEB\SITE\\**
+3.  Lancer la commande suivante, en remplaçant `utilisateur` par le nom d’utilisateur du compte :
 
-5.  Tapez la commande **python manage.py changepassword "nom de l'utilisateur"** par exemple
+    ```bash
+    sudo -u www-data /UHist/WEB/venv/bin/python manage.py changepassword utilisateur
+    ```
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-174133.png){ width=306 }
+    Si le fichier `/UHist/WEB/venv/bin/python` n’existe pas sur le serveur, utiliser plutôt `/opt/uhistorian/venv/web/bin/python`.
 
-6.  Le système vous demande d’entrer le nouveau mot de passe et de le répeter
+4.  Entrer le nouveau mot de passe, puis l’entrer de nouveau. Rien ne s’affiche pendant la saisie, c’est normal. Les mêmes règles s’appliquent.
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-174258.png){ width=306 }
-
-7.  Le mot de passe est ainsi changé
-
-### Procédure pour Linux
-
-1.  Ouvrir une session sur la passerelle (voir la procédure au lien suivant: (page Confluence non migrée) )
-
-2.  Au prompt, tapez la commande **source /scollect/venv/bin/activate** pour ouvrir l’environnement de développement
-
-3.  Tapez la commande **cd /scollect/site/scollect**
-
-4.  Tapez la commande **python manage.py changepassword "nom de l'utilisateur"** par exemple
-
-5.  ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-175102.png){ width=788 }
-
-    Le système vous demande d’entrer le nouveau mot de passe et de le répeter
-
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-175154.png){ width=784 }
-
-6.  Le mot de passe est ainsi changé
+5.  Le message `Password changed successfully` confirme le changement. L’utilisateur peut se connecter tout de suite avec le nouveau mot de passe.
