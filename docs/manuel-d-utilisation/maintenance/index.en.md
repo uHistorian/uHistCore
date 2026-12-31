@@ -1,6 +1,6 @@
 # Maintenance
 
-The maintenance functions let you change passwords, make backup copies and perform other functions that keep your system running.
+The maintenance functions let you change passwords, monitor the state of the server and install the website certificate.
 
 This section contains the following pages:
 

@@ -1,6 +1,6 @@
 # Maintenance
 
-Les  fonctions de maintenance permettent de changer les mots de passe, de faire des copies de sauvegarde et autre fonction de maintien de votre système.
+Les fonctions de maintenance permettent de changer les mots de passe, de suivre l’état du serveur et d’installer le certificat du site web.
 
 Cette section contient les pages suivantes:
 
