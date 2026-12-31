@@ -22,7 +22,7 @@ La première étape dans l'utilisation de Dataview sur votre iPhone est l'instal
 
 La première fois que vous actionner l'application, il faut remplir les champs qui vous permettront de configurer l’application.
 
-![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-191447.png){ width=108 }
+![Écran de connexion](../../assets/dataview-sur-iphone/connexion.png){ width=250 }
 
 1.  Entrez l'adresse url de la passerelle uHistorian dans le champ Passerelle.  Cette adresse vous sera donnée par l'administrateur uHistorian et commence par `https://`;
 
@@ -36,13 +36,13 @@ La première fois que vous actionner l'application, il faut remplir les champs q
 
 5.  Lorsque tous les champs sont entrés, vous êtes prêt à vous connecter:
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-191749.png){ width=102 }
+    ![Écran de connexion rempli avec des exemples](../../assets/dataview-sur-iphone/connexion-remplie.png){ width=250 }
 
-6.  cliquez sur le bouton Login et l'application établira la connexion à la passerelle (délais de 2 à 10 secondes);
+6.  cliquez sur le bouton **Connecter** et l'application établira la connexion à la passerelle (délais de 2 à 10 secondes);
 
-7.  Un message de bienvenue apparait en dessous du bouton Login et vous dirigera vers l'affichage principal de l'application;
+7.  Un message de bienvenue apparait en dessous du bouton **Connecter** et vous dirigera vers l'affichage principal de l'application;
 
-8.  Un message d'erreur peut également apparaitre sur l'affichage de connexion.  Dans ce cas, lire attentivement le message et suivre les instructions.  Dans la plupart des cas, une erreur s'est glissée dans les paramètres de connexion.  Corrigez l'erreur et cliquez de nouveau sur le bouton Login.  Si l'erreur persiste, faite à appel à votre administrateur uHistorian.
+8.  Un message d'erreur peut également apparaitre sur l'affichage de connexion.  Dans ce cas, lire attentivement le message et suivre les instructions.  Dans la plupart des cas, une erreur s'est glissée dans les paramètres de connexion.  Corrigez l'erreur et cliquez de nouveau sur le bouton **Connecter**.  Si l'erreur persiste, faite à appel à votre administrateur uHistorian.
 
 !!! info
 
@@ -64,15 +64,13 @@ Vérifier dans l'ordre :
 
 Après que l'application est installée, on peut la démarrer et se connecter à la passerelle uHistorian.
 
-1.  L'application s'ouvre sur la liste des groupes de tags qui ont été configurés dans la base de données uHistorian ([Groupes de Tags](../configuration/groupes-de-tags.md) );
+1.  L'application s'ouvre sur la liste des groupes de tags qui ont été configurés dans la base de données uHistorian ([Groupes de Tags](../configuration/groupes-de-tags.md)) (1);
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image2018-5-30-19-56-14.webp){ width=250 }
+    ![Écran principal : groupes de tags (1) et liste des tags (2)](../../assets/dataview-sur-iphone/ecran-principal.png){ width=250 }
 
 2.  On peut faire défiler la liste en déplaçant son doigt sur la liste de haut en bas ou de bas en haut;
 
-3.  Choisir un groupe de tags et ces derniers vont apparait dans la liste du bas:
-
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-192430.png){ width=252 }
+3.  Choisir un groupe de tags. Ses tags apparaissent dans la liste du bas (2);
 
 4.  Chaque tag section montre:
 
@@ -84,7 +82,7 @@ Après que l'application est installée, on peut la démarrer et se connecter à
 
 5.  Cliquer sur un tag dans la liste et cliquer sur le bouton Graphique pour afficher le graphique horaire du tag:
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/2018-05-30-20-23-23.webp){ width=250 }
+    ![Tag choisi (1) et bouton Graphique (2)](../../assets/dataview-sur-iphone/bouton-graphique.png){ width=250 }
 
 6.  L'écran avec les données du tag apparait et montre la courbe pour les 2 dernières heures:
 
@@ -104,22 +102,22 @@ Après que l'application est installée, on peut la démarrer et se connecter à
 
     - \(6\) un bouton pour rafraichir les données de l'écran
 
-8.  Cliquer sur la flèche **\< SC-Dataview** pour revenir à l'écran principal;
+8.  Cliquer sur la flèche en haut à gauche pour revenir à l'écran principal;
 
 9.  Cliquer sur le bouton Propriétés du tag afin de visualiser les différentes propriétés du tag sélectionné:
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/2018-05-30-20-01-22.webp){ width=250 }
+    ![Tag choisi (1) et bouton Propriétés (2)](../../assets/dataview-sur-iphone/bouton-proprietes.png){ width=250 }
 
 10. L'affichage qui apparait montre tous les paramètres du tag:
 
     ![Capture d’écran](../../assets/dataview-sur-iphone/image2018-5-30-20-24-49.webp){ width=250 }
 
-11. Cliquer sur la flèche **\< SC-Dataview** pour revenir à l'écran principal;
+11. Cliquer sur la flèche en haut à gauche pour revenir à l'écran principal;
 
 12. Cliquer sur le bouton de Sortir pour quitter l'application:
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/2018-05-30-20-28-08.webp){ width=249 }
+    ![Bouton Sortir](../../assets/dataview-sur-iphone/bouton-sortir.png){ width=250 }
 
 13. On est de retour à l'écran d'accueil:
 
-    ![Capture d’écran](../../assets/dataview-sur-iphone/image-20220526-191749.png){ width=102 }
+    ![Écran de connexion rempli avec des exemples](../../assets/dataview-sur-iphone/connexion-remplie.png){ width=250 }
