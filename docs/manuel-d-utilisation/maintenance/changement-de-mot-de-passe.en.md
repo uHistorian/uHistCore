@@ -1,6 +1,6 @@
 # Changing a password
 
-From the SimpliCollect home page, you can change your password:
+From the uHistorian home page, you can change your password:
 
 ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20210315-171216.png){ width=272 }
 

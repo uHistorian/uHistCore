@@ -1,6 +1,6 @@
 # Changement de mot de passe
 
-À partir de la page d’acceuil de SimpliCollect, il est possible de changer son mot de passe:
+À partir de la page d’accueil d’uHistorian, il est possible de changer son mot de passe:
 
 ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171216.png){ width=272 }
 
