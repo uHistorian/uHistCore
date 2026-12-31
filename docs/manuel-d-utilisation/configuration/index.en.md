@@ -2,17 +2,17 @@
 
 The configuration functions let you manage the operating parameters of the various uHistorian components, including:
 
-- Creating and editing Devices
+- Creating and editing [Devices](devices.md)
 
-- Creating and editing Tags
+- Creating and editing [Tags](tags.md)
 
-- Creating and editing Notifications
+- Creating and editing [Notifications](notifications-et-gestion-des-evenements.md)
 
-- General configuration
+- [General configuration](parametres-generaux.md)
 
-- Managing Data sources
+- Managing [Data sources](sources-de-donnees.md)
 
-- Security configuration and application access
+- [Security configuration](securite.md) and application access
 
 The following screen appears with all the configuration functions:
 
