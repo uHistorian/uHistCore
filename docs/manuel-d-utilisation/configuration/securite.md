@@ -8,6 +8,14 @@ L'utilisation de uHistorian demande l'utilisation de compte et de mot de passe a
 
 Les fonctions pour la configuration de la sécurité sont les suivantes:
 
+- [Navigation](#navigation)
+
+- [Créer un compte d'utilisation](#creer-un-compte-dutilisation)
+
+- [Désactiver un compte d'utilisateur](#desactiver-un-compte-dutilisateur)
+
+- [Effacer un compte d'utilisateur](#effacer-un-compte-dutilisateur)
+
 ## Navigation
 
 1.  À partir du menu principal de uHistorian, cliquer sur Sécurité;

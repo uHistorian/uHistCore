@@ -1,12 +1,12 @@
 # Dispositifs
 
-Un dispositif est un appareil électronique qui permet la capture de signaux directement (ex. : 4-20 mA, tension, etc.) ou de se raccorder à des sondes de mesure (ex. : humidité, température, etc.). uHistorian accepte les dispositifs de toutes les marques, par exemple les modules Yoctopuce ou les capteurs qui publient leurs mesures par MQTT. Veuillez consulter la section sur les modules uHistorian pour plus d'information.
+Un dispositif est un appareil électronique qui permet la capture de signaux directement (ex. : 4-20 mA, tension, etc.) ou de se raccorder à des sondes de mesure (ex. : humidité, température, etc.). uHistorian accepte les dispositifs de toutes les marques, par exemple ceux de Yoctopuce ou les capteurs qui publient leurs mesures par MQTT. Veuillez consulter la section sur les dispositifs uHistorian pour plus d'information.
 
 Une fois qu'un dispositif est raccordé à votre réseau sans fil ou câblé, ou directement à la passerelle, il faut l'ajouter dans l'application de configuration afin que la passerelle puisse en acquérir les données.
 
 L'écran suivant donne un aperçu de l'affichage de gestion des dispositifs.
 
-![Capture d’écran](../../assets/devices/devices-overview.png){ width=700 }
+[![Page Dispositifs, avec la liste, un dispositif et une de ses sondes](../../assets/devices/devices-overview.png){ width=700 }](../../assets/devices/devices-overview.png)
 
 Les caractéristiques de la configuration des dispositifs sont :
 
@@ -40,6 +40,22 @@ Les caractéristiques de la configuration des dispositifs sont :
 
 Les fonctions pour la configuration d'un dispositif sont les suivantes.
 
+- [Activer un dispositif](#activer-un-dispositif)
+
+- [Insérer un nouveau dispositif](#inserer-un-nouveau-dispositif)
+
+- [Éditer un dispositif existant](#editer-un-dispositif-existant)
+
+- [Ajouter une sonde à un dispositif existant](#ajouter-une-sonde-a-un-dispositif-existant)
+
+- [Éditer une sonde existante](#editer-une-sonde-existante)
+
+- [Retirer un dispositif existant](#retirer-un-dispositif-existant)
+
+- [Retirer une sonde d'un dispositif existant](#retirer-une-sonde-dun-dispositif-existant)
+
+- [Rechercher un dispositif ou une sonde](#rechercher-un-dispositif-ou-une-sonde)
+
 ## Activer un dispositif
 
 Pour activer ou désactiver un dispositif :
@@ -48,7 +64,7 @@ Pour activer ou désactiver un dispositif :
 
 2.  Cliquer sur la case **Actif** pour activer (crochet) ou désactiver le dispositif, puis cliquer sur la disquette pour sauvegarder :
 
-![Capture d’écran](../../assets/devices/device-active.png){ width=711 }
+![Case Actif et bouton d'enregistrement d'un dispositif](../../assets/devices/device-active.png){ width=700 }
 
 !!! info
 
@@ -56,11 +72,11 @@ Pour activer ou désactiver un dispositif :
 
 ## Insérer un nouveau dispositif
 
-1.  Ouvrir l'application de configuration et cliquer sur le bouton **Devices** pour avoir accès à la liste des dispositifs configurés au sein de la passerelle uHistorian ;
+1.  Ouvrir l'application de configuration et cliquer sur le bouton **Dispositifs** pour avoir accès à la liste des dispositifs configurés au sein de la passerelle uHistorian ;
 
 2.  Pour ajouter un nouveau dispositif, cliquer sur le bouton « + » situé au bas de l'arborescence des dispositifs :
 
-    ![Capture d’écran](../../assets/devices/device-add-button.png){ width=136 }
+    ![Bouton d'ajout d'un dispositif, sous la liste](../../assets/devices/device-add-button.png){ width=382 }
 
 3.  La fonction affiche des champs vides dans le panneau de droite pour la configuration du nouveau dispositif ;
 
@@ -80,13 +96,13 @@ Pour activer ou désactiver un dispositif :
 
 11. Cliquer sur la disquette en haut à droite du panneau pour sauvegarder l'information du nouveau dispositif :
 
-    ![Capture d’écran](../../assets/devices/device-save.png){ width=442 }
+    ![Formulaire d'un nouveau dispositif et bouton d'enregistrement](../../assets/devices/device-save.png){ width=700 }
 
 12. Le nouveau dispositif apparaît dans l'arborescence des dispositifs.
 
 Si une valeur est refusée, le formulaire reste affiché et le problème apparaît en rouge :
 
-![Capture d’écran](../../assets/devices/device-form-error.png){ width=600 }
+![Erreurs affichées en rouge au-dessus du formulaire](../../assets/devices/device-form-error.png){ width=700 }
 
 Les messages possibles sont :
 
@@ -123,13 +139,13 @@ Sous le formulaire, on trouve aussi la date de la dernière connexion du disposi
 
 1.  Sélectionner le dispositif et cliquer sur le bouton d'ajout de sonde situé à droite sur la ligne du dispositif :
 
-    ![Capture d’écran](../../assets/devices/sensor-add-button.png){ width=204 }
+    ![Bouton d'ajout d'une sonde, sur la ligne du dispositif](../../assets/devices/sensor-add-button.png){ width=382 }
 
 2.  Une nouvelle sonde nommée « Nouvelle sonde (*dispositif*, *sonde*) » apparaît sous le dispositif sélectionné ;
 
 3.  Cliquer sur la nouvelle sonde et entrer ses paramètres :
 
-    ![Capture d’écran](../../assets/devices/sensor-form.png){ width=442 }
+    ![Formulaire d'une sonde](../../assets/devices/sensor-form.png){ width=700 }
 
     1.  Le nom de la sonde (voir la documentation du dispositif)
 
@@ -165,7 +181,7 @@ Sous le formulaire, on trouve aussi la date de la dernière connexion du disposi
 
 1.  Pour retirer un dispositif, le sélectionner et cliquer sur la poubelle du panneau du dispositif ;
 
-    ![Capture d’écran](../../assets/devices/device-trash.png){ width=700 }
+    ![Poubelle du panneau du dispositif](../../assets/devices/device-trash.png){ width=700 }
 
 2.  Un message demande de confirmer l'effacement du dispositif ;
 
@@ -177,7 +193,7 @@ Sous le formulaire, on trouve aussi la date de la dernière connexion du disposi
 
 1.  Pour retirer une sonde, la sélectionner et cliquer sur la poubelle du panneau de la sonde ;
 
-    ![Capture d’écran](../../assets/devices/sensor-trash.png){ width=700 }
+    ![Poubelle du panneau de la sonde](../../assets/devices/sensor-trash.png){ width=700 }
 
 2.  Un message demande de confirmer l'effacement de la sonde ;
 
@@ -193,7 +209,7 @@ Sous le formulaire, on trouve aussi la date de la dernière connexion du disposi
 
 1.  Entrer dans la boîte de recherche le dispositif ou la sonde à trouver dans la liste. La valeur de recherche peut être seulement une partie de la description du dispositif ou de la sonde :
 
-    ![Capture d’écran](../../assets/devices/device-search.png){ width=374 }
+    ![Recherche d'un dispositif ou d'une sonde](../../assets/devices/device-search.png){ width=382 }
 
 2.  Le dispositif ou la sonde est automatiquement sélectionné, et ses propriétés sont affichées à l'écran.
 

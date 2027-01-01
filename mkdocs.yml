@@ -47,23 +47,29 @@ plugins:
             "Accueil": Home
             "Manuel d'utilisation": User Manual
             "Configuration": Configuration
-            "Devices": Devices
+            "Dispositifs": Devices
             "Tags": Tags
             "Groupes de Tags": Tag Groups
             "Notifications et gestion des événements": Notifications and event management
             "Paramètres généraux": General settings
+            "Sources de données": Data sources
             "Messages": Messages
             "Sécurité": Security
             "Interfaces": Interfaces
+            "MQTT": MQTT
+            "MQTT - EcoFlow": MQTT - EcoFlow
             "OPC-UA": OPC-UA
             "OPC-UA - Client": OPC-UA - Client
             "OPC-UA - Serveur": OPC-UA - Server
+            "OpenWeather": OpenWeather
             "Visualisation": Visualization
             "Dataview sur Web": Dataview on Web
             "Dataview sur iPhone": Dataview on iPhone
             "Eventview": Eventview
             "Maintenance": Maintenance
             "Changement de mot de passe": Changing a password
+            "Métriques du serveur": Server metrics
+            "Certificat du site web": Website certificate
 
 markdown_extensions:
   - admonition
@@ -81,19 +87,24 @@ nav:
       - manuel-d-utilisation/index.md
       - "Configuration":
           - manuel-d-utilisation/configuration/index.md
-          - "Devices": manuel-d-utilisation/configuration/devices.md
+          - "Dispositifs": manuel-d-utilisation/configuration/devices.md
           - "Tags": manuel-d-utilisation/configuration/tags.md
           - "Groupes de Tags": manuel-d-utilisation/configuration/groupes-de-tags.md
           - "Notifications et gestion des événements": manuel-d-utilisation/configuration/notifications-et-gestion-des-evenements.md
           - "Paramètres généraux": manuel-d-utilisation/configuration/parametres-generaux.md
+          - "Sources de données": manuel-d-utilisation/configuration/sources-de-donnees.md
           - "Messages": manuel-d-utilisation/configuration/messages.md
           - "Sécurité": manuel-d-utilisation/configuration/securite.md
       - "Interfaces":
           - manuel-d-utilisation/interfaces/index.md
+          - "MQTT":
+              - manuel-d-utilisation/interfaces/mqtt/index.md
+              - "MQTT - EcoFlow": manuel-d-utilisation/interfaces/mqtt/mqtt-ecoflow.md
           - "OPC-UA":
               - manuel-d-utilisation/interfaces/opc-ua/index.md
               - "OPC-UA - Client": manuel-d-utilisation/interfaces/opc-ua/opc-ua-client.md
               - "OPC-UA - Serveur": manuel-d-utilisation/interfaces/opc-ua/opc-ua-serveur.md
+          - "OpenWeather": manuel-d-utilisation/interfaces/openweather.md
       - "Visualisation":
           - manuel-d-utilisation/visualisation/index.md
           - "Dataview sur Web": manuel-d-utilisation/visualisation/dataview-sur-web.md
@@ -102,3 +113,5 @@ nav:
       - "Maintenance":
           - manuel-d-utilisation/maintenance/index.md
           - "Changement de mot de passe": manuel-d-utilisation/maintenance/changement-de-mot-de-passe.md
+          - "Métriques du serveur": manuel-d-utilisation/maintenance/metriques-du-serveur.md
+          - "Certificat du site web": manuel-d-utilisation/maintenance/certificat-du-site-web.md

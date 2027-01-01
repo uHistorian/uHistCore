@@ -2,9 +2,9 @@
 
 Dataview sur Web vous permet de visualiser vos données et d'en tirer toute la valeur:
 
-- Permets de visualiser jusqu’à 8 Tags sur un même graphique
+- Permets de visualiser jusqu’à 8 [Tags](../configuration/tags.md) sur un même graphique
 
-- Accès aux données en temps réel en provenance d’un module
+- Accès aux données en temps réel en provenance d’un [dispositif](../configuration/devices.md)
 
 - Sauvegarde les paramètres d’un affichage et permets d’y accéder à une session suivante
 
@@ -17,6 +17,18 @@ La recherche des tags dans la base de données est faite par le biais des "group
 ## Guide étape par étape
 
 Les fonctions de l'application sont les suivantes:
+
+- [Navigation](#navigation)
+
+    - [Affichage des tags](#affichage-des-tags)
+
+    - [Ajout et retrait d'un tag de l'affichage](#ajout-et-retrait-dun-tag-de-laffichage)
+
+- [Ajout d'un affichage](#ajout-dun-affichage)
+
+- [Retrait d'un affichage](#retrait-dun-affichage)
+
+- [Exporter vers Excel](#exporter-vers-excel)
 
 ## Navigation
 

@@ -14,6 +14,12 @@ The list on the left of the screen (1) contains the tag groups, and the list on 
 
 The functions for configuring a tag group are as follows:
 
+- [Add a group](#add-a-group)
+
+- [Edit a group](#edit-a-group)
+
+- [Delete a group](#delete-a-group)
+
 ## Add a group
 
 1.  Click the **+** button below the list of groups;

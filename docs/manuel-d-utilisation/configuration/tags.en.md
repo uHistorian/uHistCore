@@ -30,6 +30,28 @@ To access the configuration, click the Tag tab, which shows the list of the syst
 
 The functions for configuring a tag are as follows:
 
+- [Add a Tag](#add-a-tag)
+
+    - [Tab: General](#tab-general)
+
+    - [Tab: Signal](#tab-signal)
+
+    - [Tab: Archive](#tab-archive)
+
+    - [Tab: Calculation](#tab-calculation)
+
+    - [Equation Editor](#equation-editor)
+
+    - [Tab: Totalizer](#tab-totalizer)
+
+- [Edit a tag](#edit-a-tag)
+
+- [Stop scanning](#stop-scanning)
+
+- [Delete a tag](#delete-a-tag)
+
+- [Search for a tag](#search-for-a-tag)
+
 ## Add a Tag
 
 1.  To add a tag, click the **+** button, which frees up the fields of the display.
@@ -70,7 +92,7 @@ The functions for configuring a tag are as follows:
 
 !!! info
 
-    Other data sources (Data Source) may be added when certain interfaces are present, such as OPC-UA Client and MQTT Client
+    Other data sources (Data Source) may be added when certain interfaces are present, such as OPC-UA Client and MQTT Client. See the [Data sources](sources-de-donnees.md) page.
 
 !!! info
 

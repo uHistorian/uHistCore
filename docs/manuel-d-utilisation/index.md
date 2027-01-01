@@ -8,7 +8,7 @@ On peut accéder aux fonctions de uHistorian à partir d’une page web et du fu
 
 1.  Ouvrir le fureteur Chrome;
 
-2.  Taper l’adresse IP de la passerelle uHistorian ou l’url d’accès à uHistorian;
+2.  Taper l’adresse IP de la passerelle uHistorian ou l’url d’accès à uHistorian. Si le navigateur affiche un avertissement de sécurité, voir [Certificat du site web](maintenance/certificat-du-site-web.md);
 
 3.  La page d’identification apparait:
 

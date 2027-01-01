@@ -1,6 +1,6 @@
 # Notifications and event management
 
-Notifications alert us when the value of a Tag (i.e. a value that is measured, calculated or obtained from an external system) exceeds specific conditions (e.g. the soil humidity is too low and the soil is too dry…).
+Notifications alert us when the value of a [Tag](tags.md) (i.e. a value that is measured, calculated or obtained from an external system) exceeds specific conditions (e.g. the soil humidity is too low and the soil is too dry…).
 
 For example, you may want to receive an SMS warning if the temperature in a greenhouse exceeds 40 C or if the soil humidity falls below 30%. To do this, you can create a "Notification" in uHistorian that will monitor these values continuously and alert us when needed.
 
@@ -13,6 +13,24 @@ See the event management documentation for more information ([Event Viewer](../v
 ## Step-by-step guide
 
 The functions for configuring a notification are as follows:
+
+- [Add a notification](#add-a-notification)
+
+- [Fields related to event management](#fields-related-to-event-management)
+
+- [List of recipients](#list-of-recipients)
+
+    - [Messages received and priority](#messages-received-and-priority)
+
+- [Add a condition](#add-a-condition)
+
+    - [Activate the notification](#activate-the-notification)
+
+    - [Email and SMS examples](#email-and-sms-examples)
+
+- [Edit a condition](#edit-a-condition)
+
+- [Delete a notification](#delete-a-notification)
 
 ## Add a notification
 
@@ -64,15 +82,33 @@ The following fields let you configure the events created by notifications:
 
 ## List of recipients
 
-You can enter the recipients of the notification by choosing the recipient's name from a drop-down list. The list of recipients comes from the Settings section, in which the recipients' names are managed:
+You can enter the recipients of the notification by choosing the recipient's name from a drop-down list. The list of recipients comes from the [Settings](parametres-generaux.md#list-of-recipients) section, in which the recipients' names are managed:
 
 1.  Choose a recipient in the list; click the + button next to the list;
 
     ![Screenshot](../../assets-en/notifications-et-gestion-des-evenements/image-20220416-030853.png){ width=976 }
 
-2.  You can add as many recipients as desired. Each recipient receives the notification by email and/or by SMS on a mobile phone;
+2.  You can add as many recipients as desired. Each recipient receives the notification in the way chosen in their details: email, SMS or Pushover (see [Notification provider](parametres-generaux.md#notification-provider));
 
 3.  You can remove a recipient by clicking the Delete button on the row of the recipient in question.
+
+### Messages received and priority
+
+A recipient receives one message when the conditions are met, then another when they return to normal (`back to NORMAL`). If **Resend** is checked, a reminder is also sent at each check, according to the **Frequency**.
+
+The **Priority** changes how Pushover presents the alert:
+
+| Priority | On the phone |
+|---|---|
+| `URGENT` | Sounds and repeats until you acknowledge the alert, or until it returns to normal. Without an answer, the repeats stop after one hour, unless the server is set otherwise |
+| `MODERATE` | Sounds once, even during the quiet hours of Pushover |
+| `LOW` | Ordinary notification |
+
+The Watchdog alerts are always urgent, unless the server is set otherwise.
+
+!!! info
+
+    If an `URGENT` notification is deactivated, or its priority is changed, during an alert, the phone keeps sounding until you acknowledge it or the repeats end.
 
 ## Add a condition
 

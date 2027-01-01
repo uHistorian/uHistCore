@@ -1,6 +1,14 @@
 # Eventview
 
-La fonction de visualisation des événements permet de rechercher les événements qui ont été générés par la fonction Notification et gestion des événements ([Notifications et gestion des événements](../configuration/notifications-et-gestion-des-evenements.md)). Cette fontion génére des événements selon des critères de comparaison de la valeur d’un ou plusieurs tags. La fonction de visualisation permet de trouver des événements selon des critères de recherche. On peut analyser la liste de ces événements ou les exporter vers un chiffrier Excel.
+La fonction de visualisation des événements permet de rechercher les événements qui ont été générés par la fonction Notification et gestion des événements ([Notifications et gestion des événements](../configuration/notifications-et-gestion-des-evenements.md)). Cette fontion génére des événements selon des critères de comparaison de la valeur d’un ou plusieurs [tags](../configuration/tags.md). La fonction de visualisation permet de trouver des événements selon des critères de recherche. On peut analyser la liste de ces événements ou les exporter vers un chiffrier Excel.
+
+Les fonctions de l'application sont les suivantes:
+
+- [Recherche des événements](#recherche-des-evenements)
+
+- [Changer les paramètres d’un événement](#changer-les-parametres-dun-evenement)
+
+- [Exporter la liste vers Excel](#exporter-la-liste-vers-excel)
 
 ## Recherche des événements
 
@@ -19,7 +27,7 @@ La signification des champs relié à un événement sont énoncées au tableau 
 | Durée      | Durée de l'événement (c.-à-d. la différence entre le début et la fin).                                                                                                                   |
 | Condition  | Condition qui a créé l'événement.                                                                                                                                                        |
 | ID Notif   | Identificateur de la notification qui a été lancé pour créer l'événement (voir [Notifications et gestion des événements](../configuration/notifications-et-gestion-des-evenements.md) ). |
-| ID Autre   | Autre ID qui est appliqué à l'événement et qui est configuré dans la fiche de notification.                                                                                              |
+| ID Autre   | Autre ID qui est appliqué à l'événement et qui est configuré dans la [fiche de notification](../configuration/notifications-et-gestion-des-evenements.md#champs-relies-a-la-gestion-des-evenements).                                                                                              |
 | Actif      | L'événement est actif ou innactif.                                                                                                                                                       |
 
 1.  Sur le menu d’acceuil, cliquer sur le bouton Events Viewer pour faire apparaître l'écran:

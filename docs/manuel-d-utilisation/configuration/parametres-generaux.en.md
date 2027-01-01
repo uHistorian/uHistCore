@@ -1,12 +1,26 @@
 # General settings
 
-The purpose of this screen is to configure the general settings of the uHistorian gateway, including the customer references (customer name, site details, etc.), the external communication links, the module monitoring (*watchdog*) and certain uHistorian usage parameters. This screen also hosts the configuration of interfaces such as OPC-UA, MQTT, LIDAR485 and others.
+The purpose of this screen is to configure the general settings of the uHistorian gateway, including the customer references (customer name, site details, etc.), the external communication links, the device monitoring (*watchdog*) and certain uHistorian usage parameters. Interfaces (MQTT, OPC-UA, OpenWeather) are configured on the [Interfaces](../interfaces/index.md) page. The **Data sources** menu is described on its [own page](sources-de-donnees.md).
 
 ![Screenshot](../../assets-en/parametres-generaux/image-20220418-150658.png){ width=387 }
 
 ## Step-by-step guide
 
 The functions for configuring the settings are as follows:
+
+- [Site definition and details](#site-definition-and-details)
+
+- [Email configuration](#email-configuration)
+
+- [System operating error notifications (watchdog)](#system-operating-error-notifications-watchdog)
+
+- [List of recipients](#list-of-recipients)
+
+    - [Notification provider](#notification-provider)
+
+    - [Receive notifications with Pushover](#receive-notifications-with-pushover)
+
+    - [Remove a recipient](#remove-a-recipient)
 
 ## Site definition and details
 
@@ -22,7 +36,7 @@ This section lets you define the site and its details.
 
 4.  The "Tag prefix" field is made up of a maximum of 5 characters, which are added at the start of every tag created in "automatic" mode;
 
-5.  The maximum number of modules and the maximum number of tags that the gateway can host are also displayed on screen;
+5.  The maximum number of devices and the maximum number of tags that the gateway can host are also displayed on screen;
 
 6.  **Always click the save button to record the changes you made on the screen**.
 
@@ -46,59 +60,84 @@ These fields contain the email sending settings.
 
 ## System operating error notifications (watchdog)
 
-This section lets you configure the error notification utility (SC-Watchdog). This function monitors system errors and sends an email to the recipients who are marked to receive error messages. In addition, the Watchdog function monitors communication with the "active" data collection modules, sends an email when communication is lost, and keeps sending a message for as long as the module has not come back.
+This section, **WatchDog** in the menu on the left, lets you configure the Watchdog. This function monitors communication with the active devices and the updating of the tags. It notifies the contacts whose **Send Mess Error** box is checked.
 
-![Screenshot](../../assets-en/parametres-generaux/image-20220419-010246.png){ width=340 }
+![WatchDog section of the Settings page](../../assets-en/parametres-generaux/watchdog.png){ width=700 }
 
-1.  Subject: subject of the error message email sent by the Watchdog;
+1.  **Subject**: subject of the email sent by the Watchdog;
 
-2.  Content: body of the error message email sent by the Watchdog;
+2.  **Message**: content of this email;
 
-3.  SMS Topic: text of the SMS text message;
+3.  **SMS Topic**: text of the SMS message;
 
-4.  Execution frequency: frequency, in minutes, for monitoring the Modules and Tags;
+4.  **Execution Frequency**: age, in minutes, from which a device or a tag is considered in fault. It is also the time between two reminders;
 
-5.  Validate Modules: option for monitoring the Modules. You may want to stop monitoring the Modules if they are on the cellular network or if no measurement module is installed in the system.
+5.  **Validate Devices**: monitors the devices. You may want to stop this monitoring if they are on the cellular network or if no device is installed;
 
-6.  Validate Tags: option for monitoring the Tags.
+6.  **Validate Tag**: monitors the measured and calculated tags, and those of the server (see [Server metrics](../maintenance/metriques-du-serveur.md)). A tag whose **Scan** is `Off` is not monitored;
 
-7.  This monitoring consists of watching the value of the Tags... If a value has not been updated since the last Watchdog scan, an email is sent;
+7.  **Always click the save button to record the changes**, then ask technical support to restart the Watchdog: it reads these settings only when it starts.
 
-8.  **Always click the save button to record the changes you made on the screen.**
+For a fault, the Watchdog sends:
+
+| Message | When |
+|---|---|
+| Alert | At the start of the fault, then when another tag or device goes into fault |
+| Reminder | As long as the fault lasts, at the **Execution Frequency** |
+| Return to normal | When no monitored tag is in fault any more. The same applies, separately, to the devices |
+
+!!! info
+
+    The return to normal message is always in English: `Tags back to NORMAL` or `Devices back to NORMAL`.
 
 ## List of recipients
 
-The list of recipients contains all the possible recipients for sending notification emails or for sending error and Watchdog messages.
+This section, **Contacts** in the menu on the left, contains all the people who can receive the notifications and the Watchdog messages.
 
-![Screenshot](../../assets-en/parametres-generaux/image-20220419-011040.png){ width=340 }
+![Contacts section of the Settings page, with a Pushover contact](../../assets-en/parametres-generaux/contacts.png){ width=700 }
 
-1.  To enter a new recipient, click the "**+**" button and the data entry fields appear below the list;
+1.  To add a contact, click the **+** button. To edit a contact, click its row in the list. The fields appear below the list;
 
-2.  Enter the recipient's email address. **If the recipient does not want to receive messages by email, leave this field empty**;
+2.  Enter the **Name** and the **Email** address. If the person must not receive emails, leave the address empty;
 
-3.  Enter the email address used to receive notifications or messages by SMS. **If the recipient does not want to receive messages by SMS, leave this field empty**;
+3.  Check **Send Mess Error** if the person must receive the Watchdog messages;
 
-4.  Most cell phone companies allow SMS transmission through an email address. The format is generally *phonenumber@company.ca*. <br>The list below shows the companies operating in Quebec:
+4.  Choose the **Notification provider** (see below). The fields to fill in and the help change with this choice;
 
-    **Bell Mobility and Solo Mobile** <XXXXXXXXXX@txt.bell.ca>
+5.  Click the save button. The list is updated.
 
-    **Fido:** <XXXXXXXXXX@fido.ca>
+### Notification provider
 
-    **Koodo Mobile:** <XXXXXXXXXX@msg.koodomobile.com>
+The provider decides how the person is notified:
 
-    **Rogers:** <XXXXXXXXXX@pcs.rogers.com>
+| Provider | To fill in | What the person receives |
+|---|---|---|
+| None (email only) | Email | An email |
+| Name of a carrier, for example Bell Mobility, Fido, Koodo, Rogers or Telus | Cell phone | An SMS, sent through the carrier's gateway, and the email |
+| Cellular modem of the server (`Modem cellulaire du serveur`) | Cell phone, 10 to 15 digits | An SMS sent by the modem of the server, without an email. The server must have a modem |
+| Pushover | User key | A notification on the phone, and the email |
 
-    **TELUS:** <XXXXXXXXXX@msg.telus.com>
+The **Cell phone** field shows `Required` when the provider needs it. Otherwise, it is optional.
 
-    **Virgin Mobile:** <XXXXXXXXXX@vmobile.ca>
+### Receive notifications with Pushover
 
-5.  For a recipient to receive error messages, check the **Send Error Msg** box;
+[Pushover](https://pushover.net) is an application for iPhone and Android. An urgent alert sounds until you acknowledge it.
 
-6.  **Once finished, click the Save button and the list of recipients will be refreshed;**
+1.  Install the Pushover application on the phone and create an account;
 
-7.  To edit the fields of a recipient, choose the recipient in the list and the values appear in the edit fields below the list;
+2.  On an iPhone, allow the **critical alerts** of Pushover so that an emergency sounds even in silent mode;
 
-8.  Make the required changes and click the save button.
+3.  On the Pushover site, copy the **User Key**: 30 letters and digits;
+
+4.  In the details of the contact, choose `Pushover`, paste the key in **User key** and save.
+
+The key is encrypted in the database. After that, the field stays empty: leaving it empty keeps the stored key, and typing a new key replaces it. Choosing another provider deletes the key when you save. The **Show the stored key** button asks again for the password of your uHistorian account.
+
+!!! info
+
+    The server must first be prepared for Pushover by technical support. The text of the alerts goes through the Internet and the Pushover servers.
+
+The effect of the priority of a notification is described in [Messages received and priority](notifications-et-gestion-des-evenements.md#messages-received-and-priority).
 
 ### Remove a recipient
 

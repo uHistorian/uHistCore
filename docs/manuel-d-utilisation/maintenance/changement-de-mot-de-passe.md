@@ -1,67 +1,60 @@
 # Changement de mot de passe
 
-À partir de la page d’acceuil de SimpliCollect, il est possible de changer son mot de passe:
+Chaque utilisateur peut changer son propre mot de passe à partir de la page d’accueil d’uHistorian.
 
-![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171216.png){ width=272 }
+Les sections de cette page sont les suivantes :
 
-1.  Cliquer sur Mot de passe.
+- [Changer son mot de passe](#changer-son-mot-de-passe)
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171047.png){ width=272 }
+- [Règles à respecter](#regles-a-respecter)
 
-2.  Entrer votre nouveau mot de passe.
+- [Réinitialiser un mot de passe perdu](#reinitialiser-un-mot-de-passe-perdu)
 
-3.  Entrer votre nouveau mot de passe une deuxième fois pour confirmer que vous avez bien entrer votre mot de passe.
+## Changer son mot de passe
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171252.png){ width=272 }
+1.  Dans le haut de la page d’accueil, cliquer sur **Mot de passe**.
 
-4.  Cliquer sur Appliquer.
+    ![Page d’accueil, bouton Mot de passe](../../assets/changement-de-mot-de-passe/accueil.png){ width=720 }
 
-5.  L’application revient à l'écran d’Acceuil lorsque le nouveau mot de passe à été sauvegardé.
+2.  Entrer le nouveau mot de passe dans **Mot de passe**, puis l’entrer une deuxième fois dans **Confirme mot de passe**.
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171328.png){ width=272 }
+    ![Formulaire du nouveau mot de passe](../../assets/changement-de-mot-de-passe/nouveau-mot-de-passe.png){ width=720 }
 
-6.  Un message apparaîtreras si les mots de passe ne sont pas identiques.
+3.  Cliquer sur **Appliquer**.
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20210315-171359.png){ width=272 }
+Quand le nouveau mot de passe est enregistré, l’application revient à la page d’accueil.
 
-## Initialisation d’un mot de passe perdu
+## Règles à respecter
 
-Si un utilisateur à perdu son mot de passe, incluant le compte **admin**, et qu’il faut le réinitialiser, il faut ouvrir une session sur Windows ou Linux.
+Le mot de passe doit :
 
-### Procédure dans Windows
+- contenir au moins 8 caractères ;
+- ne pas être composé uniquement de chiffres ;
+- ne pas être un mot de passe trop courant ;
+- ne pas trop ressembler au nom d’utilisateur, au prénom ou au nom.
 
-1.  Ouvrir une session sur la passerelle (voir la procédure au lien suivant: Session Windows 10 )
+Si une règle n’est pas respectée, ou si les deux mots de passe sont différents, un message en rouge l’indique et l’ancien mot de passe reste en vigueur.
 
-2.  Dans WIndows, cliquez sur la “Loupe” dans le coin inférieur gauche et tapez la commande **cmd** pour ouvrir une fenêtre de commande
+![Message affiché quand les mots de passe ne sont pas identiques](../../assets/changement-de-mot-de-passe/message-erreur.png){ width=720 }
 
-3.  Au prompt, tapez la commande **\SCollect\WEB\SITE\StartVENV.bat** pour ouvrir l’environnement de développement
+## Réinitialiser un mot de passe perdu
 
-4.  Tapez la commande **cd \SCollect\WEB\SITE\\**
+Un mot de passe perdu, même celui d’un administrateur, se réinitialise directement sur le serveur Linux d’uHistorian. Il faut un compte qui a le droit d’utiliser `sudo` ; sinon, communiquez avec le support technique.
 
-5.  Tapez la commande **python manage.py changepassword "nom de l'utilisateur"** par exemple
+1.  Ouvrir une session sur le serveur, par exemple avec SSH.
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-174133.png){ width=306 }
+2.  Aller dans le dossier du site web :
 
-6.  Le système vous demande d’entrer le nouveau mot de passe et de le répeter
+    ```bash
+    cd /UHist/WEB/UHist
+    ```
 
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-174258.png){ width=306 }
+3.  Lancer la commande suivante, en remplaçant `utilisateur` par le nom d’utilisateur du compte :
 
-7.  Le mot de passe est ainsi changé
+    ```bash
+    sudo -u www-data /UHist/WEB/venv/bin/python manage.py changepassword utilisateur
+    ```
 
-### Procédure pour Linux
+4.  Entrer le nouveau mot de passe, puis l’entrer de nouveau. Rien ne s’affiche pendant la saisie, c’est normal. Les mêmes règles s’appliquent.
 
-1.  Ouvrir une session sur la passerelle (voir la procédure au lien suivant: (page Confluence non migrée) )
-
-2.  Au prompt, tapez la commande **source /scollect/venv/bin/activate** pour ouvrir l’environnement de développement
-
-3.  Tapez la commande **cd /scollect/site/scollect**
-
-4.  Tapez la commande **python manage.py changepassword "nom de l'utilisateur"** par exemple
-
-5.  ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-175102.png){ width=788 }
-
-    Le système vous demande d’entrer le nouveau mot de passe et de le répeter
-
-    ![Capture d’écran](../../assets/changement-de-mot-de-passe/image-20211107-175154.png){ width=784 }
-
-6.  Le mot de passe est ainsi changé
+5.  Le message `Password changed successfully` confirme le changement. L’utilisateur peut se connecter tout de suite avec le nouveau mot de passe.

@@ -1,67 +1,60 @@
 # Changing a password
 
-From the SimpliCollect home page, you can change your password:
+Each user can change their own password from the uHistorian home page.
 
-![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20210315-171216.png){ width=272 }
+The sections of this page are as follows:
 
-1.  Click Password.
+- [Changing your password](#changing-your-password)
 
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20210315-171047.png){ width=272 }
+- [Password rules](#password-rules)
 
-2.  Enter your new password.
+- [Resetting a lost password](#resetting-a-lost-password)
 
-3.  Enter your new password a second time to confirm that you entered it correctly.
+## Changing your password
 
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20210315-171252.png){ width=272 }
+1.  At the top of the home page, click **Password**.
 
-4.  Click Apply.
+    ![Home page, Password button](../../assets-en/changement-de-mot-de-passe/accueil.png){ width=720 }
 
-5.  The application returns to the Home screen once the new password has been saved.
+2.  Enter the new password in **Password**, then enter it a second time in **Confirm Password**.
 
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20210315-171328.png){ width=272 }
+    ![New password form](../../assets-en/changement-de-mot-de-passe/nouveau-mot-de-passe.png){ width=720 }
 
-6.  A message appears if the passwords are not identical.
+3.  Click **Apply**.
 
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20210315-171359.png){ width=272 }
+Once the new password has been saved, the application returns to the home page.
+
+## Password rules
+
+The password must:
+
+- contain at least 8 characters;
+- not be made up of digits only;
+- not be a commonly used password;
+- not be too similar to the username, first name or last name.
+
+If a rule is not met, or if the two passwords are different, a message in red says so and the old password stays in effect.
+
+![Message shown when the passwords don't match](../../assets-en/changement-de-mot-de-passe/message-erreur.png){ width=720 }
 
 ## Resetting a lost password
 
-If a user has lost their password, including the **admin** account, and it must be reset, you must open a session on Windows or Linux.
+A lost password, even an administrator's, is reset directly on the uHistorian Linux server. You need an account that is allowed to use `sudo`; otherwise, contact technical support.
 
-### Procedure in Windows
+1.  Open a session on the server, for example with SSH.
 
-1.  Open a session on the gateway (see the procedure at the following link: Session Windows 10 )
+2.  Go to the web site folder:
 
-2.  In Windows, click the "magnifying glass" in the lower left corner and type the command **cmd** to open a command window
+    ```bash
+    cd /UHist/WEB/UHist
+    ```
 
-3.  At the prompt, type the command **\SCollect\WEB\SITE\StartVENV.bat** to open the development environment
+3.  Run the following command, replacing `username` with the username of the account:
 
-4.  Type the command **cd \SCollect\WEB\SITE\\**
+    ```bash
+    sudo -u www-data /UHist/WEB/venv/bin/python manage.py changepassword username
+    ```
 
-5.  Type the command **python manage.py changepassword "user name"**, for example
+4.  Enter the new password, then enter it again. Nothing is displayed while you type; this is normal. The same rules apply.
 
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20211107-174133.png){ width=306 }
-
-6.  The system asks you to enter the new password and to repeat it
-
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20211107-174258.png){ width=306 }
-
-7.  The password is now changed
-
-### Procedure for Linux
-
-1.  Open a session on the gateway (see the procedure at the following link: (Confluence page not migrated) )
-
-2.  At the prompt, type the command **source /scollect/venv/bin/activate** to open the development environment
-
-3.  Type the command **cd /scollect/site/scollect**
-
-4.  Type the command **python manage.py changepassword "user name"**, for example
-
-5.  ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20211107-175102.png){ width=788 }
-
-    The system asks you to enter the new password and to repeat it
-
-    ![Screenshot](../../assets-en/changement-de-mot-de-passe/image-20211107-175154.png){ width=784 }
-
-6.  The password is now changed
+5.  The message `Password changed successfully` confirms the change. The user can sign in right away with the new password.

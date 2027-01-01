@@ -4,8 +4,8 @@ Les fonctions de visualisation et d’accès aux données permettent de chercher
 
 Ces applications incluent:
 
-- Dataview Web
+- [Dataview Web](dataview-sur-web.md)
 
-- Dataview iPhone
+- [Dataview iPhone](dataview-sur-iphone.md)
 
-- Event Viewer
+- [Event Viewer](eventview.md)

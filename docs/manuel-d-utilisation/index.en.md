@@ -8,7 +8,7 @@ The uHistorian functions can be accessed from a web page using the Google Chrome
 
 1.  Open the Chrome browser;
 
-2.  Type the IP address of the uHistorian gateway or the URL used to access uHistorian;
+2.  Type the IP address of the uHistorian gateway or the URL used to access uHistorian. If the browser shows a security warning, see [Website certificate](maintenance/certificat-du-site-web.md);
 
 3.  The login page appears:
 
