@@ -20,6 +20,8 @@ The functions for configuring a notification are as follows:
 
 - [List of recipients](#list-of-recipients)
 
+    - [Messages received and priority](#messages-received-and-priority)
+
 - [Add a condition](#add-a-condition)
 
     - [Activate the notification](#activate-the-notification)
@@ -86,9 +88,27 @@ You can enter the recipients of the notification by choosing the recipient's nam
 
     ![Screenshot](../../assets-en/notifications-et-gestion-des-evenements/image-20220416-030853.png){ width=976 }
 
-2.  You can add as many recipients as desired. Each recipient receives the notification by email and/or by SMS on a mobile phone;
+2.  You can add as many recipients as desired. Each recipient receives the notification in the way chosen in their details: email, SMS or Pushover (see [Notification provider](parametres-generaux.md#notification-provider));
 
 3.  You can remove a recipient by clicking the Delete button on the row of the recipient in question.
+
+### Messages received and priority
+
+A recipient receives one message when the conditions are met, then another when they return to normal (`back to NORMAL`). If **Resend** is checked, a reminder is also sent at each check, according to the **Frequency**.
+
+The **Priority** changes how Pushover presents the alert:
+
+| Priority | On the phone |
+|---|---|
+| `URGENT` | Sounds and repeats until you acknowledge the alert, or until it returns to normal. Without an answer, the repeats stop after one hour, unless the server is set otherwise |
+| `MODERATE` | Sounds once, even during the quiet hours of Pushover |
+| `LOW` | Ordinary notification |
+
+The Watchdog alerts are always urgent, unless the server is set otherwise.
+
+!!! info
+
+    If an `URGENT` notification is deactivated, or its priority is changed, during an alert, the phone keeps sounding until you acknowledge it or the repeats end.
 
 ## Add a condition
 

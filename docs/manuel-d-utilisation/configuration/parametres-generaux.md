@@ -16,6 +16,10 @@ Les fonctions pour la configuration des paramètres de sont les suivantes:
 
 - [Liste des destinataires](#liste-des-destinataires)
 
+    - [Fournisseur de notifications](#fournisseur-de-notifications)
+
+    - [Recevoir les notifications avec Pushover](#recevoir-les-notifications-avec-pushover)
+
     - [Retirer un destinataire](#retirer-un-destinataire)
 
 ## Définition et coordonnées du site
@@ -56,59 +60,84 @@ Ces champs contiennent les paramètres d'envois de courriel.
 
 ## Notifications sur les erreurs de fonctionnement du système (watchdog)
 
-Cette section permet de configurer l'utilitaire de notifications des erreurs (SC-Watchdog).  Cette fonction surveille les erreurs de système et envoi un courriel aux destinataires qui sont marqués pour recevoir les messages d'erreur. De plus, la fonction Watchdog surveille la communication avec les dispositifs “actifs” de collecte de données et envois un courriel lorsque la communication est compromise et renvoi un message tant et aussi longtemps que le dispositif n’est pas de retour.
+Cette section, **WatchDog** dans le menu de gauche, permet de configurer le Watchdog. Cette fonction surveille la communication avec les dispositifs actifs et la mise à jour des tags. Elle avertit les contacts dont la case **Envoyer Mess Erreur** est cochée.
 
-![Capture d’écran](../../assets/parametres-generaux/image-20220419-010246.png){ width=340 }
+![Section WatchDog de la page Paramètres](../../assets/parametres-generaux/watchdog.png){ width=700 }
 
-1.  Objet:  Sujet du courriel des messages d'erreur envoyé par le Watchdog;
+1.  **Objet** : sujet du courriel envoyé par le Watchdog ;
 
-2.  Contenu:  Message du courriel des messages d'erreur envoyé par le Watchdog;
+2.  **Message** : contenu de ce courriel ;
 
-3.  SMS Topic:  Message du message texte SMS;
+3.  **SMS Topic** : texte du message SMS ;
 
-4.  Fréquence d'exécution:  Fréquence en minutes pour la surveillance des Dispositifs et des Tags;
+4.  **Fréquence d'exécution** : âge, en minutes, à partir duquel un dispositif ou un tag est considéré en panne. C'est aussi le délai entre deux rappels ;
 
-5.  Valider Dispositifs:  Option pour la surveillance des Dispositifs. On peut vouloir cesser la surveillance des Dispositifs si ces derniers sont sur le réseau cellulaire ou qu'aucun dispositif de mesure n’est installé dans le système.
+5.  **Valider Dispositifs** : surveille les dispositifs. On peut vouloir cesser cette surveillance s'ils sont sur le réseau cellulaire ou si aucun dispositif n'est installé ;
 
-6.  Valider Tags:  Option pour la surveillance des Tags.
+6.  **Valider Tags** : surveille les tags mesurés et calculés, et ceux du serveur (voir [Métriques du serveur](../maintenance/metriques-du-serveur.md)). Un tag dont le **Scan** est à `Off` n'est pas surveillé ;
 
-7.  Cette surveillance consiste à surveiller la valeur des Tags... Si une valeur n'a pas été mise à jour depuis le dernier balayage du Watchdog, alors un courriel est envoyé;
+7.  **Toujours cliquer sur le bouton de sauvegarde pour enregistrer les changements**, puis demander au support technique de redémarrer le Watchdog : il lit ces réglages à son démarrage seulement.
 
-8.  **Toujours cliquer sur le bouton de sauvegarde pour enregistrer les changements que vous avez apporter à l'écran.**
+Pour une panne, le Watchdog envoie :
+
+| Message | Quand |
+|---|---|
+| Alerte | Au début de la panne, puis quand un autre tag ou dispositif tombe en panne |
+| Rappel | Tant que la panne dure, selon la **Fréquence d'exécution** |
+| Retour à la normale | Quand plus aucun tag surveillé n'est en panne. Il en va de même, à part, pour les dispositifs |
+
+!!! info
+
+    Le message de retour à la normale est toujours en anglais : `Tags back to NORMAL` ou `Devices back to NORMAL`.
 
 ## Liste des destinataires
 
-La liste des destinataires contient tous les destinataires possibles pour l'envoi de courriels de notifications ou pour l'envoi des messages d’erreur et du Watchdog.
+Cette section, **Contacts** dans le menu de gauche, contient toutes les personnes qui peuvent recevoir les notifications et les messages du Watchdog.
 
-![Capture d’écran](../../assets/parametres-generaux/image-20220419-011040.png){ width=340 }
+![Section Contacts de la page Paramètres, avec un contact Pushover](../../assets/parametres-generaux/contacts.png){ width=700 }
 
-1.  Pour entrer un nouveau destinataire, cliquer sur le bouton “**+**” et les champs de saisie de données apparaissent sous la liste;
+1.  Pour ajouter un contact, cliquer sur le bouton **+**. Pour modifier un contact, cliquer sur sa ligne dans la liste. Les champs apparaissent sous la liste ;
 
-2.  Entrer l'adresse courriel du destinataire.  **Si le destinataire ne veut pas recevoir les messages par courriel, laisser ce champ vide**;
+2.  Entrer le **Nom** et l'adresse **Courriel**. Pour que la personne ne reçoive pas de courriel, laisser l'adresse vide ;
 
-3.  Entrer l'adresse de courriel pour recevoir les notification ou message par SMS.  **Si le destinataire ne veut pas recevoir les messages par SMS, laisser ce champ vide**;
+3.  Cocher **Envoyer Mess Erreur** si la personne doit recevoir les messages du Watchdog ;
 
-4.  La plupart des compagnies de cellulaire permettent la transmission de SMS via une adresse courriel. Le format est généralement, le format est *no* [*téléphone@compagnie.ca.*](mailto:téléphone@compagnie.ca.) <br>La liste ci-dessous représente les compagnies en fonction au Québec:
+4.  Choisir le **Fournisseur de notifications** (voir ci-dessous). Les champs à remplir et l'aide changent selon ce choix ;
 
-    **Bell Mobilité et Solo Mobile** <XXXXXXXXXX@txt.bell.ca>
+5.  Cliquer sur le bouton de sauvegarde. La liste est mise à jour.
 
-    **Fido:** <XXXXXXXXXX@fido.ca>
+### Fournisseur de notifications
 
-    **Koodo Mobile:** <XXXXXXXXXX@msg.koodomobile.com>
+Le fournisseur décide de la façon dont la personne est avertie :
 
-    **Rogers:** <XXXXXXXXXX@pcs.rogers.com>
+| Fournisseur | À remplir | Ce que la personne reçoit |
+|---|---|---|
+| Aucun (courriel seulement) | Courriel | Un courriel |
+| Nom d'un opérateur, par exemple Bell Mobility, Fido, Koodo, Rogers ou Telus | Cellulaire | Un SMS, envoyé par la passerelle de l'opérateur, et le courriel |
+| Modem cellulaire du serveur | Cellulaire, de 10 à 15 chiffres | Un SMS envoyé par le modem du serveur, sans courriel. Le serveur doit avoir un modem |
+| Pushover | Clé utilisateur | Une notification sur le téléphone, et le courriel |
 
-    **TELUS :** <XXXXXXXXXX@msg.telus.com>
+Le champ **Cellulaire** indique `Obligatoire` quand le fournisseur en a besoin. Sinon, il est facultatif.
 
-    **Virgin Mobile:** <XXXXXXXXXX@vmobile.ca>
+### Recevoir les notifications avec Pushover
 
-5.  Pour qu’un destinataire recoive les messages d’erreur, cocher la case **Envoyer Mess Erreur** ;
+[Pushover](https://pushover.net) est une application pour iPhone et Android. Une alerte urgente y sonne jusqu'à ce qu'on la confirme.
 
-6.  **Une fois terminé, cliquer sur le bouton Sauvegarder et la liste des destinataires seras rafraîchie;**
+1.  Installer l'application Pushover sur le téléphone et créer un compte ;
 
-7.  Pour éditer les champ d’un destinataire, choisir le destinataire dans la liste et les valeurs apparaissent dans les champs d'édition sous la liste;
+2.  Sur l'iPhone, autoriser les **alertes critiques** de Pushover pour qu'une urgence sonne même en mode silencieux ;
 
-8.  Faire les changements réquis et cliquer sur le boutin de sauvegarde.
+3.  Sur le site de Pushover, copier la clé **User Key** : 30 lettres et chiffres ;
+
+4.  Dans la fiche du contact, choisir `Pushover`, coller la clé dans **Clé utilisateur** et sauvegarder.
+
+La clé est chiffrée dans la base de données. Ensuite, le champ reste vide : le laisser ainsi garde la clé enregistrée, et y écrire une nouvelle clé la remplace. Choisir un autre fournisseur efface la clé à la sauvegarde. Le bouton **Afficher la clé enregistrée** redemande le mot de passe de votre compte uHistorian.
+
+!!! info
+
+    Le serveur doit d'abord être préparé pour Pushover par le support technique. Le texte des alertes passe par Internet et par les serveurs de Pushover.
+
+L'effet de la priorité d'une notification est décrit dans [Messages reçus et priorité](notifications-et-gestion-des-evenements.md#messages-recus-et-priorite).
 
 ### Retirer un destinataire
 
